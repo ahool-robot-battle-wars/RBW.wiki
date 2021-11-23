@@ -53,7 +53,7 @@
 ```
 
 
-## [x] 0.5 RefreshToken
+## [x] 0.4 RefreshToken
     GET /api/v1/auth/refreshToken
 ### Headers:
 | Field | Description | Optional |
