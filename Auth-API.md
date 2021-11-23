@@ -8,6 +8,7 @@
 | email || NO|
 | name | |NO|
 | gender | ||
+| dateOfBirth| ||
 ### Returns:
 ```json
 {
@@ -25,6 +26,7 @@
 | email | |NO|
 | name | |NO|
 | gender | ||
+| dateOfBirth| ||
 ### Returns:
 ```json
 {
@@ -44,6 +46,7 @@
 | password | |NO|
 | name | ||
 | gender | ||
+| dateOfBirth| ||
 ### Returns:
 ```json
 {
