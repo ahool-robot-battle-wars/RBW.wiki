@@ -11,7 +11,24 @@
 ### Returns:
 ```json
 {
-    "data": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im5hdHRhcG9uLnJAbGl2ZS5jb20iLCJpZCI6IjViMmNhODgxYmRmZGQ4NGYxZmE1ZmU0MCIsImV4cCI6MTUyOTc0MDA1NSwiaWF0IjoxNTI5NjUzNjU1LCJpc3MiOiJhaG9vLXN0dWRpby5jby50aCJ9.NXuT7_IH8ScQI9riJpkO0fHZ_3OjUFyS80Ua_vHS0q4",
+    "data":{
+           "token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im5hdHRhcG9uLnJAbGl2ZS5jb20iLCJpZCI6IjViMmN...",
+            "user":{
+                "_id":"619b824bcdc4c75037362955",
+                "name" : "อัศนันท์ วิเชียร",
+                "tel" : "0866847336",
+                "dateOfBirth" : "05/16/1993",
+                "email":"atsananwichain@hotmail.com",
+                "username":"atsanan",
+                "googleId" : "103012409061888563170",
+                "googleEmail" : "sanan48@gmail.com",
+                "facebookId" : "592696988706548",
+                "facebookEmail" : "atsananwichain2019@gmail.com",
+                "isVerified":false,
+                "verifiedDate":"",
+                "lastLogin":""
+           }
+    }
     "isSuccess": true,
     "message":"success Login with Manual"
 }
@@ -41,9 +58,26 @@
 ### Returns Success:
 ```json
 {
-    "data": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im5hdHRhcG9uLnJAbGl2ZS5jb20iLCJpZCI6IjViMmNhODgxYmRmZGQ4NGYxZmE1ZmU0MCIsImV4cCI6MTUyOTc0MDA1NSwiaWF0IjoxNTI5NjUzNjU1LCJpc3MiOiJhaG9vLXN0dWRpby5jby50aCJ9.NXuT7_IH8ScQI9riJpkO0fHZ_3OjUFyS80Ua_vHS0q4",
+    "data": {
+            "token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im5hdHRhcG9uLnJAbGl2ZS5jb20iLCJpZCI6IjViMmN...",
+            "user":{
+                "_id":"619b824bcdc4c75037362955",
+                "name" : "อัศนันท์ วิเชียร",
+                "tel" : "0866847336",
+                "dateOfBirth" : "05/16/1993",
+                "email":"atsananwichain@hotmail.com",
+                "username":"atsanan",
+                "googleId" : "103012409061888563170",
+                "googleEmail" : "sanan48@gmail.com",
+                "facebookId" : "592696988706548",
+                "facebookEmail" : "atsananwichain2019@gmail.com",
+                "isVerified":false,
+                "verifiedDate":"",
+                "lastLogin":""
+           } 
+    },
     "isSuccess": true,
-     "message":"success Register with Manual"
+    "message":"success Register with Manual"
 }
 ```
 
@@ -57,8 +91,54 @@
    "message":"Fail Register with Manual"
 }
 ```
+## [x] 0.3 Confirm Email User Manual
+    POST /api/v1/auth/manual/conFirmEmail
 
-## [x] 0.3 Link User Manual
+### Form data:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| email|| NO|
+| pin|| NO|
+
+### Returns:
+```json
+{
+    "data":{
+       "token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im5hdHRhcG9uLnJAbGl2ZS5jb20iLCJpZCI6IjViMmN...",
+            "user":{
+                "_id":"619b824bcdc4c75037362955",
+                "name" : "อัศนันท์ วิเชียร",
+                "tel" : "0866847336",
+                "dateOfBirth" : "05/16/1993",
+                "email":"atsananwichain@hotmail.com",
+                "username":"atsanan",
+                "googleId" : "103012409061888563170",
+                "googleEmail" : "sanan48@gmail.com",
+                "facebookId" : "592696988706548",
+                "facebookEmail" : "atsananwichain2019@gmail.com",
+                "isVerified":false,
+                "verifiedDate":"",
+                "lastLogin":""
+           }  
+     },
+    "isSuccess": true,
+    "message":"Please Recive Your Email For Reset Password"
+}
+```
+
+### Returns Fali:
+```json
+{
+    "data": {
+     "error":"Email Not Found",
+     "code":404
+    },
+   "isSuccess": true,
+   "message":"Fail Forgot Password"
+}
+```
+
+## [x] 0.4 Link User Manual
     POST /api/v1/auth/manual/linkUser
 ### Headers:
 | Field | Description | Optional |
@@ -105,7 +185,7 @@
 ```
 
 
-## [x] 0.4 Unlink User Manual
+## [x] 0.5 Unlink User Manual
     POST /api/v1/auth/manual/unLinkUser
 ### Headers:
 | Field | Description | Optional |
@@ -152,8 +232,8 @@
 ```
 
 
-## [x] 0.5 User Change Password
-    POST /api/v1/change/manual/changePassword
+## [x] 0.6 User Change Password
+    POST /api/v1/auth/manual/changePassword
 ### Headers:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
@@ -198,7 +278,8 @@
 ```
 
 
-## [x] 0.5 User forgot Password
+
+## [x] 0.7 User forgot Password
     POST /api/v1/auth/manual/forgotPassword
 ### Headers:
 | Field | Description | Optional |
@@ -233,7 +314,7 @@
 ```
 
 
-## [x] 0.5 Login Google
+## [x] 0.8 Login Google
     POST /api/v1/auth/google/login
 ### Form data:
 | Field | Description | Optional |
@@ -242,7 +323,24 @@
 ### Returns:
 ```json
 {
-    "data": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im5hdHRhcG9uLnJAbGl2ZS5jb20iLCJpZCI6IjViMmNhODgxYmRmZGQ4NGYxZmE1ZmU0MCIsImV4cCI6MTUyOTc0MDA1NSwiaWF0IjoxNTI5NjUzNjU1LCJpc3MiOiJhaG9vLXN0dWRpby5jby50aCJ9.NXuT7_IH8ScQI9riJpkO0fHZ_3OjUFyS80Ua_vHS0q4",
+     "data": {
+            "token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im5hdHRhcG9uLnJAbGl2ZS5jb20iLCJpZCI6IjViMmN...",
+            "user":{
+                "_id":"619b824bcdc4c75037362955",
+                "name" : "อัศนันท์ วิเชียร",
+                "tel" : "0866847336",
+                "dateOfBirth" : "05/16/1993",
+                "email":"atsananwichain@hotmail.com",
+                "username":"atsanan",
+                "googleId" : "103012409061888563170",
+                "googleEmail" : "sanan48@gmail.com",
+                "facebookId" : "592696988706548",
+                "facebookEmail" : "atsananwichain2019@gmail.com",
+                "isVerified":false,
+                "verifiedDate":"",
+                "lastLogin":""
+           } 
+    },
     "isSuccess": true,
     "message":"success Login with google"
 }
@@ -259,7 +357,7 @@
    "message":"Fail Login with Google"
 }
 ```
-## [x] 0.6 Register Google
+## [x] 0.9 Register Google
     POST /api/v1/google/register
 ### Headers:
 | Field | Description | Optional |
@@ -306,7 +404,7 @@
 }
 ```
 
-## [x] 0.7 Link User Google
+## [x] 0.10 Link User Google
     POST /api/v1/auth/google/linkUser
 ### Headers:
 | Field | Description | Optional |
@@ -352,7 +450,7 @@
 }
 ```
 
-## [x] 0.8 Unlink User Google
+## [x] 0.11 Unlink User Google
     POST /api/v1/auth/google/linkUser
 ### Headers:
 | Field | Description | Optional |
@@ -397,7 +495,7 @@
 }
 ```
 
-## [x] 0.9 Login Facebook
+## [x] 0.12 Login Facebook
     POST /api/v1/auth/facebook/login
 ### Form data:
 | Field | Description | Optional |
@@ -406,14 +504,31 @@
 ### Returns:
 ```json
 {
-    "data": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im5hdHRhcG9uLnJAbGl2ZS5jb20iLCJpZCI6IjViMmNhODgxYmRmZGQ4NGYxZmE1ZmU0MCIsImV4cCI6MTUyOTc0MDA1NSwiaWF0IjoxNTI5NjUzNjU1LCJpc3MiOiJhaG9vLXN0dWRpby5jby50aCJ9.NXuT7_IH8ScQI9riJpkO0fHZ_3OjUFyS80Ua_vHS0q4",
+  "data": {
+            "token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im5hdHRhcG9uLnJAbGl2ZS5jb20iLCJpZCI6IjViMmN...",
+            "user":{
+                "_id":"619b824bcdc4c75037362955",
+                "name" : "อัศนันท์ วิเชียร",
+                "tel" : "0866847336",
+                "dateOfBirth" : "05/16/1993",
+                "email":"atsananwichain@hotmail.com",
+                "username":"atsanan",
+                "googleId" : "103012409061888563170",
+                "googleEmail" : "sanan48@gmail.com",
+                "facebookId" : "592696988706548",
+                "facebookEmail" : "atsananwichain2019@gmail.com",
+                "isVerified":false,
+                "verifiedDate":"",
+                "lastLogin":""
+           } 
+    }
     "isSuccess": true,
     "message":"success Login with Facebook"
 }
 ```
 
-## [x] 0.10 Register Facebook
-    POST /api/v1/auth/register/facebook
+## [x] 0.13 Register Facebook
+    POST /api/v1/auth/facebook/register
 ### Form data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
@@ -425,13 +540,30 @@
 ### Returns:
 ```json
 {
-    "data": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im5hdHRhcG9uLnJAbGl2ZS5jb20iLCJpZCI6IjViMmNhODgxYmRmZGQ4NGYxZmE1ZmU0MCIsImV4cCI6MTUyOTc0MDA1NSwiaWF0IjoxNTI5NjUzNjU1LCJpc3MiOiJhaG9vLXN0dWRpby5jby50aCJ9.NXuT7_IH8ScQI9riJpkO0fHZ_3OjUFyS80Ua_vHS0q4",
+    "data": {
+            "token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im5hdHRhcG9uLnJAbGl2ZS5jb20iLCJpZCI6IjViMmN...",
+            "user":{
+                "_id":"619b824bcdc4c75037362955",
+                "name" : "อัศนันท์ วิเชียร",
+                "tel" : "0866847336",
+                "dateOfBirth" : "05/16/1993",
+                "email":"atsananwichain@hotmail.com",
+                "username":"atsanan",
+                "googleId" : "103012409061888563170",
+                "googleEmail" : "sanan48@gmail.com",
+                "facebookId" : "592696988706548",
+                "facebookEmail" : "atsananwichain2019@gmail.com",
+                "isVerified":false,
+                "verifiedDate":"",
+                "lastLogin":""
+           } 
+    }
     "isSuccess": true,
     "message":"success Register with Facebook"
 }
 ```
 
-## [x] 0.11 Link User Facebook
+## [x] 0.14 Link User Facebook
     POST /api/v1/auth/facebook/linkUser
 ### Headers:
 | Field | Description | Optional |
@@ -467,7 +599,7 @@
 ```
 
 
-## [x] 0.12 Unlink User Facebook
+## [x] 0.15 Unlink User Facebook
     POST /api/v1/auth/facebook/unLinkUser
 ### Headers:
 | Field | Description | Optional |
@@ -511,7 +643,7 @@
    "message":"Fail unlink Google"
 }
 ```
-## [x] 0.13 Login Guest
+## [x] 0.16 Login Guest
     POST /api/v1/auth/guest/loginOrRegiser
 ### Form data:
 | Field | Description | Optional |
@@ -522,13 +654,33 @@
 ### Returns Success:
 ```json
 {
-    "data": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im5hdHRhcG9uLnJAbGl2ZS5jb20iLCJpZCI6IjViMmNhODgxYmRmZGQ4NGYxZmE1ZmU0MCIsImV4cCI6MTUyOTc0MDA1NSwiaWF0IjoxNTI5NjUzNjU1LCJpc3MiOiJhaG9vLXN0dWRpby5jby50aCJ9.NXuT7_IH8ScQI9riJpkO0fHZ_3OjUFyS80Ua_vHS0q4",
+    "data": {
+            "token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im5hdHRhcG9uLnJAbGl2ZS5jb20iLCJpZCI6IjViMmN...",
+            "user":{
+                "_id":"619b824bcdc4c75037362955",
+                "name" : "อัศนันท์ วิเชียร",
+                "tel" : "0866847336",
+                "dateOfBirth" : "05/16/1993",
+                "email":"atsananwichain@hotmail.com",
+                "username":"atsanan",
+                "googleId" : "103012409061888563170",
+                "googleEmail" : "sanan48@gmail.com",
+                "facebookId" : "592696988706548",
+                "facebookEmail" : "atsananwichain2019@gmail.com",
+                "isVerified":false,
+                "verifiedDate":"",
+                "lastLogin":"",
+                "os":"",
+                "deviceId":"",
+                "deviceName":""
+           } 
+    },
     "isSuccess": true,
     "message":"success Login with Facebook"
 }
 ```
 
-## [x] 0.14 Link User Guest
+## [x] 0.17 Link User Guest
     POST /api/v1/linkUser/guest
 ### Headers:
 | Field | Description | Optional |
@@ -579,7 +731,7 @@
 }
 ```
 
-## [x] 0.15 Unlink User Guest
+## [x] 0.18 Unlink User Guest
     POST /api/v1/auth/guest/unLinkUser
 ### Headers:
 | Field | Description | Optional |
@@ -630,7 +782,7 @@
 ```
 
 
-## [x] 0.16 RefreshToken
+## [x] 0.19 RefreshToken
     GET /api/v1/auth/refreshToken
 ### Headers:
 | Field | Description | Optional |
@@ -639,14 +791,34 @@
 ### Return:
 ``` json
 {
-    "data": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im5hdHRhcG9uLnJAbGl2ZS5jb20iLCJpZCI6IjViMzA2ZGJkYmRmZGQ4NGYxZmFlOGI0MCIsImV4cCI6MTUzMDE1ODY0NiwiaWF0IjoxNTMwMDcyMjQ2LCJpc3MiOiJuYXR0YXBvbi5yQGxpdmUuY29tIn0.XghHHAg5qKRLqYuQ7g7Y7qolT4YeAlbwJrQcGDp1AHQ",
+   "data": {
+            "token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im5hdHRhcG9uLnJAbGl2ZS5jb20iLCJpZCI6IjViMmN...",
+            "user":{
+                "_id":"619b824bcdc4c75037362955",
+                "name" : "อัศนันท์ วิเชียร",
+                "tel" : "0866847336",
+                "dateOfBirth" : "05/16/1993",
+                "email":"atsananwichain@hotmail.com",
+                "username":"atsanan",
+                "googleId" : "103012409061888563170",
+                "googleEmail" : "sanan48@gmail.com",
+                "facebookId" : "592696988706548",
+                "facebookEmail" : "atsananwichain2019@gmail.com",
+                "isVerified":false,
+                "verifiedDate":"",
+                "lastLogin":"",
+                "os":"",
+                "deviceId":"",
+                "deviceName":""
+           } 
+    },
     "isSuccess": true,
     "message":"Success Refresh Token"
 
 }
 ```
 
-## [x] 0.17 profile
+## [x] 0.20 profile
     GET /api/v1/auth/profile
 ### Headers:
 | Field | Description | Optional |
@@ -674,7 +846,7 @@
 }
 ```
 
-## [x] 0.18 Update Profile
+## [x] 0.21 Update Profile
     GET /api/v1/auth/updateProfile
 ### Headers:
 | Field | Description | Optional |
@@ -709,7 +881,7 @@
 
 
 
-## [x] 0.19 Logout
+## [x] 0.22 Logout
     GET /api/v1/auth/logout
 ### Headers:
 | Field | Description | Optional |
