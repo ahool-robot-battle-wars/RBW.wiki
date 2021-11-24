@@ -1,7 +1,7 @@
 # 0. Authentication API.
 
 ## [x] 0.1 Login Manual
-    POST /api/v1/auth/register/manual
+    POST /api/v1/auth/manual/login
 ### Form data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
@@ -28,7 +28,7 @@
 }
 ```
 ## [x] 0.2 Register Manual
-    POST /api/v1/auth/register/manual
+    POST /api/v1/auth/manual/register
 ### Form data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
@@ -59,8 +59,12 @@
 ```
 
 ## [x] 0.3 Link User Manual
-    POST /api/v1/auth/linkUser/manual
-### Form data:
+    POST /api/v1/auth/manual/linkUser
+### Headers:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| `Authorization` | Access token| No|
+### Form Data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
 | username|| NO|
@@ -102,7 +106,11 @@
 
 
 ## [x] 0.4 Unlink User Manual
-    POST /api/v1/auth/unLinkUser/manual
+    POST /api/v1/auth/manual/unLinkUser
+### Headers:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| `Authorization` | Access token| No|
 ### Form data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
@@ -143,8 +151,90 @@
 }
 ```
 
-## [x] 0.5 Login Gooele
-    POST /api/v1/auth/login/google
+
+## [x] 0.5 User Change Password
+    POST /api/v1/change/manual/changePassword
+### Headers:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| `Authorization` | Access token| No|
+### Form data:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| password|| NO|
+
+### Returns:
+```json
+{
+    "data":{
+            "user":{
+                "_id":"619b824bcdc4c75037362955",
+                "name" : "อัศนันท์ วิเชียร",
+                "tel" : "0866847336",
+                "dateOfBirth" : "05/16/1993",
+                "email":"atsananwichain@hotmail.com",
+                "username":"atsanan",
+                "googleId" : "103012409061888563170",
+                "googleEmail" : "sanan48@gmail.com",
+                "facebookId" : "592696988706548",
+                "facebookEmail" : "atsananwichain2019@gmail.com",
+           }
+     },
+    "isSuccess": true,
+    "message":"success Link with Manual"
+}
+```
+
+### Returns Fali:
+```json
+{
+    "data": {
+     "error":"Cannot Unlink Manual You have 1 type login",
+     "code":403
+    },
+   "isSuccess": true,
+   "message":"Fail Unlink with Manual"
+}
+```
+
+
+## [x] 0.5 User forgot Password
+    POST /api/v1/auth/manual/forgotPassword
+### Headers:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| `Authorization` | Access token| No|
+### Form data:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| email|| NO|
+
+### Returns:
+```json
+{
+    "data":{
+        
+     },
+    "isSuccess": true,
+    "message":"Please Recive Your Email For Reset Password"
+}
+```
+
+### Returns Fali:
+```json
+{
+    "data": {
+     "error":"Email Not Found",
+     "code":404
+    },
+   "isSuccess": true,
+   "message":"Fail Forgot Password"
+}
+```
+
+
+## [x] 0.5 Login Google
+    POST /api/v1/auth/google/login
 ### Form data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
@@ -169,8 +259,12 @@
    "message":"Fail Login with Google"
 }
 ```
-## [x] 0.6 Register Gooele
-    POST /api/v1/register/google
+## [x] 0.6 Register Google
+    POST /api/v1/google/register
+### Headers:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| `Authorization` | Access token| No|
 ### Form data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
@@ -213,8 +307,12 @@
 ```
 
 ## [x] 0.7 Link User Google
-    POST /api/v1/linkUser/google
+    POST /api/v1/auth/google/linkUser
 ### Headers:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| `Authorization` | Access token| No|
+### Form Data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
 | userId| user Id||
@@ -242,9 +340,25 @@
 
 }
 ```
+### Returns Fali:
+```json
+{
+    "data": {
+     "error":"Facebook Id is Already.",
+     "code":404 
+    },
+   "isSuccess": true,
+   "message":"Fail Login with Google"
+}
+```
+
 ## [x] 0.8 Unlink User Google
-    POST /api/v1/linkUser/google
+    POST /api/v1/auth/google/linkUser
 ### Headers:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| `Authorization` | Access token| No|
+### Form Data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
 | userId| user Id||
@@ -275,16 +389,16 @@
 ```json
 {
     "data": {
-     "error":"Google Id is Not Found.",
+     "error":"Facebook Id is Not Found.",
      "code":404 
     },
    "isSuccess": true,
-   "message":"Fail unlink Google"
+   "message":"Fail unlink Facebook"
 }
 ```
 
 ## [x] 0.9 Login Facebook
-    POST /api/v1/auth/login/facebook
+    POST /api/v1/auth/facebook/login
 ### Form data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
@@ -304,7 +418,7 @@
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
 | googleId | |NO|
-| email | |NO|
+| googleEmail | |NO|
 | name | |NO|
 | tel | ||
 | dateOfBirth| ||
@@ -318,8 +432,12 @@
 ```
 
 ## [x] 0.11 Link User Facebook
-    POST /api/v1/linkUser/facebook
+    POST /api/v1/auth/facebook/linkUser
 ### Headers:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| `Authorization` | Access token| No|
+### Form Data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
 | userId| user Id||
@@ -350,7 +468,11 @@
 
 
 ## [x] 0.12 Unlink User Facebook
-    POST /api/v1/unLinkUser/facebook
+    POST /api/v1/auth/facebook/unLinkUser
+### Headers:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| `Authorization` | Access token| No|
 ### Headers:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
@@ -389,8 +511,126 @@
    "message":"Fail unlink Google"
 }
 ```
+## [x] 0.13 Login Guest
+    POST /api/v1/auth/guest/loginOrRegiser
+### Form data:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| os | |NO|
+| deviceId | |NO|
+| deviceName | |NO|
+### Returns Success:
+```json
+{
+    "data": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im5hdHRhcG9uLnJAbGl2ZS5jb20iLCJpZCI6IjViMmNhODgxYmRmZGQ4NGYxZmE1ZmU0MCIsImV4cCI6MTUyOTc0MDA1NSwiaWF0IjoxNTI5NjUzNjU1LCJpc3MiOiJhaG9vLXN0dWRpby5jby50aCJ9.NXuT7_IH8ScQI9riJpkO0fHZ_3OjUFyS80Ua_vHS0q4",
+    "isSuccess": true,
+    "message":"success Login with Facebook"
+}
+```
 
-## [x] 0.7 RefreshToken
+## [x] 0.14 Link User Guest
+    POST /api/v1/linkUser/guest
+### Headers:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| `Authorization` | Access token| No|
+
+### Form Data:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| userId| user Id||
+| os | |NO|
+| deviceId | |NO|
+| deviceName | |NO|
+### Return:
+``` json
+{
+    "data": {
+          "user":{
+           "id":"619b824bcdc4c75037362955",
+           "name" : "อัศนันท์ วิเชียร",
+           "tel" : "0866847336",
+           "dateOfBirth" : "05/16/1993",
+           "email":"atsananwichain@hotmail.com",
+           "username":"atsanan",
+           "googleId" : "103012409061888563170",
+           "googleEmail" : "sanan48@gmail.com",
+           "facebookId" : "592696988706548",
+           "facebookEmail" : "atsananwichain2019@gmail.com",
+           "os":"",
+           "deviceId":"",
+           "deviceName":""
+        },
+     },
+    "isSuccess": true,
+    "message":"Success Link Guest"
+
+}
+```
+### Returns Fali:
+```json
+{
+    "data": {
+     "error":"deviceId is Already.",
+     "code":404 
+    },
+   "isSuccess": true,
+   "message":"Fail unlink Guesr"
+}
+```
+
+## [x] 0.15 Unlink User Guest
+    POST /api/v1/auth/guest/unLinkUser
+### Headers:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| `Authorization` | Access token| No|
+### Form Data:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| userId| user Id||
+| os | |NO|
+| deviceId | |NO|
+| deviceName | |NO|
+### Return:
+``` json
+{
+    "data": {
+          "user":{
+           "id":"619b824bcdc4c75037362955",
+           "name" : "อัศนันท์ วิเชียร",
+           "tel" : "0866847336",
+           "dateOfBirth" : "05/16/1993",
+           "email":"atsananwichain@hotmail.com",
+           "username":"atsanan",
+           "googleId" : "103012409061888563170",
+           "googleEmail" : "sanan48@gmail.com",
+           "facebookId" : "592696988706548",
+           "facebookEmail" : "atsananwichain2019@gmail.com",
+           "os":"",
+           "deviceId":"",
+           "deviceName":""
+        },
+     },
+    "isSuccess": true,
+    "message":"Success  Unlink Guest"
+
+}
+```
+### Returns Fali:
+```json
+{
+    "data": {
+     "error":"Device Id is Not Found.",
+     "code":404 
+    },
+   "isSuccess": true,
+   "message":"Fail unlink Guest"
+}
+```
+
+
+## [x] 0.16 RefreshToken
     GET /api/v1/auth/refreshToken
 ### Headers:
 | Field | Description | Optional |
@@ -406,7 +646,7 @@
 }
 ```
 
-## [x] 0.8 profile
+## [x] 0.17 profile
     GET /api/v1/auth/profile
 ### Headers:
 | Field | Description | Optional |
@@ -434,12 +674,13 @@
 }
 ```
 
-## [x] 0.9 Update Profile
+## [x] 0.18 Update Profile
     GET /api/v1/auth/updateProfile
 ### Headers:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
 | `Authorization` | Access token| No|
+### Form Data:
 | email | ||
 | name | ||
 | tel | ||
@@ -467,25 +708,9 @@
 
 
 
-## [x] 0.10 Change Password
-    GET /api/v1/auth/changePassword
-### Headers:
-| Field | Description | Optional |
-| ------ | ----------------------------------|---------|
-| id | User Id| No|
-| Password | | No|
-### Return:
-``` json
-{
-    "data": {
-     },
-    "isSuccess": true,
-    "message":"Success Change Password"
-}
-```
 
-## [x] 0.11 Logout
-    GET /api/v1/auth/changePassword
+## [x] 0.19 Logout
+    GET /api/v1/auth/logout
 ### Headers:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
