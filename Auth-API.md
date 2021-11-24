@@ -238,11 +238,11 @@
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
 | `Authorization` | Access token| No|
-### Form data:
+### Form Data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
-| password|| NO|
-
+|oldPassword|| NO|
+|newPassword|| NO|
 ### Returns:
 ```json
 {
