@@ -69,3 +69,40 @@
     "isSuccess": true
 }
 ```
+
+
+## [x] 0.6 Bride Social
+    GET /api/v1/auth/brideSocialId
+### Headers:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| type | Type Social Id| No|
+| socialId| Social Id| No|
+| email| email social login | No|
+### Return:
+``` json
+{
+    "data": {
+       "success":"Success Bride Social Id"
+     },
+    "isSuccess": true
+}
+```
+
+
+## [x] 0.7 Bride Social
+    GET /api/v1/auth/removeSocialId
+### Headers:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| type | Type Social Id| No|
+| id | User Id| No|
+### Return:
+``` json
+{
+    "data": {
+       "success":"Success Remove Social Id"
+     },
+    "isSuccess": true
+}
+```
