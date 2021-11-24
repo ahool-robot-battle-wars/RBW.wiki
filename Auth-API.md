@@ -1,26 +1,6 @@
 # 0. Authentication API.
 
-## [x] 0.1 Register Manual
-    POST /api/v1/auth/register/manual
-### Form data:
-| Field | Description | Optional |
-| ------ | ----------------------------------|---------|
-| email | |NO|
-| username | |NO|
-| password | |NO|
-| name | |No|
-| tel| ||
-| dateOfBirth| ||
-### Returns:
-```json
-{
-    "data": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im5hdHRhcG9uLnJAbGl2ZS5jb20iLCJpZCI6IjViMmNhODgxYmRmZGQ4NGYxZmE1ZmU0MCIsImV4cCI6MTUyOTc0MDA1NSwiaWF0IjoxNTI5NjUzNjU1LCJpc3MiOiJhaG9vLXN0dWRpby5jby50aCJ9.NXuT7_IH8ScQI9riJpkO0fHZ_3OjUFyS80Ua_vHS0q4",
-    "isSuccess": true,
-     "message":"success Register with Manual"
-}
-```
-
-## [x] 0.2 Login Manual
+## [x] 0.1 Login Manual
     POST /api/v1/auth/register/manual
 ### Form data:
 | Field | Description | Optional |
@@ -37,26 +17,134 @@
 }
 ```
 
-## [x] 0.3 Register Gooele
-    POST /api/v1/auth/register/google
+### Returns Fali:
+```json
+{
+    "data": {
+         "error":"username or password Invalid" 
+    },
+   "isSuccess": true,
+   "message":"Fail Login with Manual"
+}
+```
+## [x] 0.2 Register Manual
+    POST /api/v1/auth/register/manual
 ### Form data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
-| googleId | |NO|
 | email | |NO|
-| name | |NO|
-| tel | ||
+| username | |NO|
+| password | |NO|
+| name | |No|
+| tel| ||
 | dateOfBirth| ||
-### Returns:
+### Returns Success:
 ```json
 {
     "data": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im5hdHRhcG9uLnJAbGl2ZS5jb20iLCJpZCI6IjViMmNhODgxYmRmZGQ4NGYxZmE1ZmU0MCIsImV4cCI6MTUyOTc0MDA1NSwiaWF0IjoxNTI5NjUzNjU1LCJpc3MiOiJhaG9vLXN0dWRpby5jby50aCJ9.NXuT7_IH8ScQI9riJpkO0fHZ_3OjUFyS80Ua_vHS0q4",
     "isSuccess": true,
-    "message":"success Register with Google"
+     "message":"success Register with Manual"
 }
 ```
 
-## [x] 0.4 Login Gooele
+### Returns Fali:
+```json
+{
+    "data": {
+     "error":"username,email,password is required" 
+    },
+   "isSuccess": true,
+   "message":"Fail Register with Manual"
+}
+```
+
+## [x] 0.3 Link User Manual
+    POST /api/v1/auth/linkUser/manual
+### Form data:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| username|| NO|
+| password|| NO|
+
+### Returns:
+```json
+{
+    "data":{
+            "user":{
+                "_id":"619b824bcdc4c75037362955",
+                "name" : "อัศนันท์ วิเชียร",
+                "tel" : "0866847336",
+                "dateOfBirth" : "05/16/1993",
+                "email":"atsananwichain@hotmail.com",
+                "username":"atsanan",
+                "googleId" : "103012409061888563170",
+                "googleEmail" : "sanan48@gmail.com",
+                "facebookId" : "592696988706548",
+                "facebookEmail" : "atsananwichain2019@gmail.com",
+           }
+     },
+    "isSuccess": true,
+    "message":"success Link with Manual"
+}
+```
+
+### Returns Fali:
+```json
+{
+    "data": {
+     "error":"username,password is already",
+     "code":400
+    },
+   "isSuccess": true,
+   "message":"Fail Link User with Manual"
+}
+```
+
+
+## [x] 0.4 Unlink User Manual
+    POST /api/v1/auth/unLinkUser/manual
+### Form data:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| username|| NO|
+| password|| NO|
+
+### Returns:
+```json
+{
+    "data":{
+            "user":{
+                "_id":"619b824bcdc4c75037362955",
+                "name" : "อัศนันท์ วิเชียร",
+                "tel" : "0866847336",
+                "dateOfBirth" : "05/16/1993",
+                "email":"atsananwichain@hotmail.com",
+                "username":"atsanan",
+                "googleId" : "103012409061888563170",
+                "googleEmail" : "sanan48@gmail.com",
+                "facebookId" : "592696988706548",
+                "facebookEmail" : "atsananwichain2019@gmail.com",
+           }
+     },
+    "isSuccess": true,
+    "message":"success Link with Manual"
+}
+```
+
+### Returns Fali:
+```json
+{
+    "data": {
+     "error":"Cannot Unlink Manual You have 1 type login",
+     "code":403
+    },
+   "isSuccess": true,
+   "message":"Fail Unlink with Manual"
+}
+```
+
+
+## [x] 0.5 Login Gooele
     POST /api/v1/auth/login/google
 ### Form data:
 | Field | Description | Optional |
@@ -71,7 +159,81 @@
 }
 ```
 
-## [x] 0.5 Register Facebook
+### Returns Fali:
+```json
+{
+    "data": {
+     "error":"Google Id not found",
+     "code":404 
+    },
+   "isSuccess": true,
+   "message":"Fail Login with Google"
+}
+```
+## [x] 0.6 Register Gooele
+    POST /api/v1/register/google
+### Form data:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| googleId| user Id||
+| googleEmail | ||
+| name | ||
+| tel | ||
+| dateOfBirth| ||
+### Returns:
+```json
+{
+    "data":{
+         "user":{
+                "_id":"619b824bcdc4c75037362955",
+                "name" : "อัศนันท์ วิเชียร",
+                "tel" : "0866847336",
+                "dateOfBirth" : "05/16/1993",
+                "email":"atsananwichain@hotmail.com",
+                "username":"atsanan",
+                "googleId" : "103012409061888563170",
+                "googleEmail" : "sanan48@gmail.com",
+                "facebookId" : "592696988706548",
+                "facebookEmail" : "atsananwichain2019@gmail.com",
+          }
+     }
+    "isSuccess": true,
+    "message":"success Register with Google"
+}
+```
+
+## [x] 0.5 Link User Google
+    POST /api/v1/linkUser/google
+### Headers:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| userId| user Id||
+| googleId| google Id||
+| googleEmail| email Google | |
+### Return:
+``` json
+{
+    "data": {
+          "user":{
+           "id":"619b824bcdc4c75037362955",
+           "name" : "อัศนันท์ วิเชียร",
+           "tel" : "0866847336",
+           "dateOfBirth" : "05/16/1993",
+           "email":"atsananwichain@hotmail.com",
+           "username":"atsanan",
+           "googleId" : "103012409061888563170",
+           "googleEmail" : "sanan48@gmail.com",
+           "facebookId" : "592696988706548",
+           "facebookEmail" : "atsananwichain2019@gmail.com",
+        },
+     },
+    "isSuccess": true,
+    "message":"Success Link Google"
+
+}
+```
+
+## [x] 0.6 Register Facebook
     POST /api/v1/auth/register/facebook
 ### Form data:
 | Field | Description | Optional |
@@ -105,17 +267,14 @@
 }
 ```
 
-## [x] 0.5 Bind Social
-    POST /api/v1/auth/bindSocial
+## [x] 0.5 Link User
+    POST /api/v1/linkUser/google
 ### Headers:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
 | userId| user Id||
 | googleId| google Id||
-| emailGoogle| email Google | |
-| facebookId| facebook Id| |
-| emailGoogle| email Facebook | |
-
+| googleEmail| email Google | |
 ### Return:
 ``` json
 {
@@ -126,10 +285,11 @@
            "tel" : "0866847336",
            "dateOfBirth" : "05/16/1993",
            "email":"atsananwichain@hotmail.com",
+           "username":"atsanan",
            "googleId" : "103012409061888563170",
-           "emailGoogle" : "sanan48@gmail.com",
+           "googleEmail" : "sanan48@gmail.com",
            "facebookId" : "592696988706548",
-           "emailGoogle" : "atsananwichain2019@gmail.com",
+           "facebookEmail" : "atsananwichain2019@gmail.com",
         },
      },
     "isSuccess": true,
