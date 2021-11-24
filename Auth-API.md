@@ -45,7 +45,7 @@
 | googleId | |NO|
 | email | |NO|
 | name | |NO|
-| tel | |NO|
+| tel | ||
 | dateOfBirth| ||
 ### Returns:
 ```json
@@ -79,7 +79,7 @@
 | googleId | |NO|
 | email | |NO|
 | name | |NO|
-| tel | |NO|
+| tel | ||
 | dateOfBirth| ||
 ### Returns:
 ```json
