@@ -143,7 +143,6 @@
 }
 ```
 
-
 ## [x] 0.5 Login Gooele
     POST /api/v1/auth/login/google
 ### Form data:
@@ -201,8 +200,19 @@
     "message":"success Register with Google"
 }
 ```
+### Returns Fali:
+```json
+{
+    "data": {
+     "error":"Google Id is Already.",
+     "code":404 
+    },
+   "isSuccess": true,
+   "message":"Fail Login with Google"
+}
+```
 
-## [x] 0.5 Link User Google
+## [x] 0.7 Link User Google
     POST /api/v1/linkUser/google
 ### Headers:
 | Field | Description | Optional |
@@ -232,49 +242,13 @@
 
 }
 ```
-
-## [x] 0.6 Register Facebook
-    POST /api/v1/auth/register/facebook
-### Form data:
-| Field | Description | Optional |
-| ------ | ----------------------------------|---------|
-| googleId | |NO|
-| email | |NO|
-| name | |NO|
-| tel | ||
-| dateOfBirth| ||
-### Returns:
-```json
-{
-    "data": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im5hdHRhcG9uLnJAbGl2ZS5jb20iLCJpZCI6IjViMmNhODgxYmRmZGQ4NGYxZmE1ZmU0MCIsImV4cCI6MTUyOTc0MDA1NSwiaWF0IjoxNTI5NjUzNjU1LCJpc3MiOiJhaG9vLXN0dWRpby5jby50aCJ9.NXuT7_IH8ScQI9riJpkO0fHZ_3OjUFyS80Ua_vHS0q4",
-    "isSuccess": true,
-    "message":"success Register with Facebook"
-}
-```
-
-## [x] 0.4 Login Facebook
-    POST /api/v1/auth/login/facebook
-### Form data:
-| Field | Description | Optional |
-| ------ | ----------------------------------|---------|
-| facebookId | |NO|
-### Returns:
-```json
-{
-    "data": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im5hdHRhcG9uLnJAbGl2ZS5jb20iLCJpZCI6IjViMmNhODgxYmRmZGQ4NGYxZmE1ZmU0MCIsImV4cCI6MTUyOTc0MDA1NSwiaWF0IjoxNTI5NjUzNjU1LCJpc3MiOiJhaG9vLXN0dWRpby5jby50aCJ9.NXuT7_IH8ScQI9riJpkO0fHZ_3OjUFyS80Ua_vHS0q4",
-    "isSuccess": true,
-    "message":"success Login with Facebook"
-}
-```
-
-## [x] 0.5 Link User
+## [x] 0.8 Unlink User Google
     POST /api/v1/linkUser/google
 ### Headers:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
 | userId| user Id||
 | googleId| google Id||
-| googleEmail| email Google | |
 ### Return:
 ``` json
 {
@@ -293,21 +267,64 @@
         },
      },
     "isSuccess": true,
-    "message":"Success Bride Social Id"
+    "message":"Success  Unlink Google"
 
 }
 ```
+### Returns Fali:
+```json
+{
+    "data": {
+     "error":"Google Id is Not Found.",
+     "code":404 
+    },
+   "isSuccess": true,
+   "message":"Fail unlink Google"
+}
+```
 
+## [x] 0.9 Login Facebook
+    POST /api/v1/auth/login/facebook
+### Form data:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| facebookId | |NO|
+### Returns:
+```json
+{
+    "data": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im5hdHRhcG9uLnJAbGl2ZS5jb20iLCJpZCI6IjViMmNhODgxYmRmZGQ4NGYxZmE1ZmU0MCIsImV4cCI6MTUyOTc0MDA1NSwiaWF0IjoxNTI5NjUzNjU1LCJpc3MiOiJhaG9vLXN0dWRpby5jby50aCJ9.NXuT7_IH8ScQI9riJpkO0fHZ_3OjUFyS80Ua_vHS0q4",
+    "isSuccess": true,
+    "message":"success Login with Facebook"
+}
+```
 
-## [x] 0.6 Bind Social Remove
-    POST /api/v1/auth/bindSocialRemove
+## [x] 0.10 Register Facebook
+    POST /api/v1/auth/register/facebook
+### Form data:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| googleId | |NO|
+| email | |NO|
+| name | |NO|
+| tel | ||
+| dateOfBirth| ||
+### Returns:
+```json
+{
+    "data": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im5hdHRhcG9uLnJAbGl2ZS5jb20iLCJpZCI6IjViMmNhODgxYmRmZGQ4NGYxZmE1ZmU0MCIsImV4cCI6MTUyOTc0MDA1NSwiaWF0IjoxNTI5NjUzNjU1LCJpc3MiOiJhaG9vLXN0dWRpby5jby50aCJ9.NXuT7_IH8ScQI9riJpkO0fHZ_3OjUFyS80Ua_vHS0q4",
+    "isSuccess": true,
+    "message":"success Register with Facebook"
+}
+```
+
+## [x] 0.11 Link User Facebook
+    POST /api/v1/linkUser/facebook
 ### Headers:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
-| userId| user Id|No|
-| googleIdRemove| google Id bool  ||
-| facebookIdRemove| facebook Id bool| |
-
+| userId| user Id||
+| facebookId| google Id||
+| facebookEmail| email Google | |
 ### Return:
 ``` json
 {
@@ -318,20 +335,60 @@
            "tel" : "0866847336",
            "dateOfBirth" : "05/16/1993",
            "email":"atsananwichain@hotmail.com",
-           "googleId" : "",
-           "emailGoogle" : "",
-           "facebookId" : "",
-           "emailGoogle" : "",
+           "username":"atsanan",
+           "googleId" : "103012409061888563170",
+           "googleEmail" : "sanan48@gmail.com",
+           "facebookId" : "592696988706548",
+           "facebookEmail" : "atsananwichain2019@gmail.com",
         },
      },
     "isSuccess": true,
-    "message":"Success Remove Bride Social Id"
+    "message":"Success Link Facebook"
 
 }
 ```
 
 
+## [x] 0.12 Unlink User Facebook
+    POST /api/v1/unLinkUser/facebook
+### Headers:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| userId| user Id||
+| facebookId| facebook Id||
+### Return:
+``` json
+{
+    "data": {
+          "user":{
+           "id":"619b824bcdc4c75037362955",
+           "name" : "อัศนันท์ วิเชียร",
+           "tel" : "0866847336",
+           "dateOfBirth" : "05/16/1993",
+           "email":"atsananwichain@hotmail.com",
+           "username":"atsanan",
+           "googleId" : "103012409061888563170",
+           "googleEmail" : "sanan48@gmail.com",
+           "facebookId" : "592696988706548",
+           "facebookEmail" : "atsananwichain2019@gmail.com",
+        },
+     },
+    "isSuccess": true,
+    "message":"Success  Unlink Facebook"
 
+}
+```
+### Returns Fali:
+```json
+{
+    "data": {
+     "error":"Google Id is Not Found.",
+     "code":404 
+    },
+   "isSuccess": true,
+   "message":"Fail unlink Google"
+}
+```
 
 ## [x] 0.7 RefreshToken
     GET /api/v1/auth/refreshToken
