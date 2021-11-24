@@ -70,6 +70,34 @@
 }
 ```
 
+## [x] 0.5 profile
+    GET /api/v1/auth/profile
+### Headers:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| `Authorization` | Access token| No|
+### Return:
+``` json
+{
+    "data": {
+         "user":{
+           "id":"619b824bcdc4c75037362955",
+           "name" : "อัศนันท์ วิเชียร",
+           "tel" : "0866847336",
+           "dateOfBirth" : "05/16/1993",
+            "password":"",
+           "email":"atsananwichain@hotmail.com",
+           "googleId" : "103012409061888563170",
+           "emailGoogle" : "sanan48@gmail.com",
+           "facebookId" : "592696988706548",
+           "emailGoogle" : "atsananwichain2019@gmail.com",
+  
+          }
+     },
+    "isSuccess": true
+}
+```
+
 
 ## [x] 0.6 Bride Social
     GET /api/v1/auth/brideSocialId
@@ -102,6 +130,40 @@
 {
     "data": {
        "success":"Success Remove Social Id"
+     },
+    "isSuccess": true
+}
+```
+
+
+## [x] 0.8 Change Password
+    GET /api/v1/auth/changePassword
+### Headers:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| id | User Id| No|
+| Password | | No|
+### Return:
+``` json
+{
+    "data": {
+       "success":"Success Change Password"
+     },
+    "isSuccess": true
+}
+```
+
+## [x] 0.9 Logout
+    GET /api/v1/auth/changePassword
+### Headers:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| id | User Id| No|
+### Return:
+``` json
+{
+    "data": {
+       "success":"Success Logout"
      },
     "isSuccess": true
 }
