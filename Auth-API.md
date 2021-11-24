@@ -144,7 +144,7 @@
 ### Headers:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
-| userId| user Id||
+| userId| user Id|No|
 | googleIdRemove| google Id bool  ||
 | facebookIdRemove| facebook Id bool| |
 
