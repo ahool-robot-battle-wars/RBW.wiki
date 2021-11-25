@@ -252,7 +252,7 @@
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
 |oldPassword|oldPassword form register | NO|
-|newPassword|newPassword | NO|
+|newPassword|set password 8 character text,number and special character| NO|
 ### Returns:
 ```json
 {
