@@ -56,7 +56,7 @@
 | email | email|NO|
 | username |username 8 character |NO|
 | password | set password 8 character text,number and special character|NO|
-| name |name|No|
+| name |name|NO|
 | tel|tel number 10 character ||
 | dateOfBirth|dateOfBirth format dd/mm/yy||
 ### Returns Success:
@@ -286,8 +286,6 @@
    "message":"Fail Unlink with Manual"
 }
 ```
-
-
 
 ## [x] 0.7 User forgot Password
     POST /api/v1/auth/manual/forgotPassword
@@ -549,9 +547,9 @@
 ### Form data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
-| facebookId | |NO|
-| fasEmail | |NO|
-| name | |NO|
+| facebookId | facebook Id auth |NO|
+| facebookEmail |facebook Email auth |NO|
+| name |facebook name auth||
 | tel| |tel number 10 character |
 | dateOfBirth|dateOfBirth format dd/mm/yy||
 ### Returns:
@@ -593,7 +591,7 @@
 | ------ | ----------------------------------|---------|
 | userId| user Id||
 | facebookId| facebook Id||
-| facebookEmail|facebook email  | |
+| facebookEmail|facebook Email  | |
 ### Return:
 ``` json
 {
