@@ -2,11 +2,13 @@
 
 ## [x] 0.1 Login Manual
     POST /api/v1/auth/manual/login
+### Description: 
+    ส่ง username password ที่สมัครไว้แล้ว เพื่อเข้าสู่ระบบ 
 ### Form data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
-| username|| NO|
-| password|| NO|
+| username|username form register| NO|
+| password|password form register| NO|
 
 ### Returns:
 ```json
@@ -46,15 +48,17 @@
 ```
 ## [x] 0.2 Register Manual
     POST /api/v1/auth/manual/register
+### Description: 
+    ส่งข้อมูลต่างๆ เพื่อสมัครสมาชิกเพื่อเข้าเกมส์
 ### Form data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
-| email | |NO|
-| username | |NO|
-| password | |NO|
-| name | |No|
-| tel| ||
-| dateOfBirth| ||
+| email | email|NO|
+| username |username 8 character |NO|
+| password | set password 8 character text,number and special character|NO|
+| name |name|No|
+| tel| |tel number 10 character |
+| dateOfBirth|dateOfBirth format dd/mm/yy||
 ### Returns Success:
 ```json
 {
@@ -93,12 +97,13 @@
 ```
 ## [x] 0.3 Confirm Email User Manual
     POST /api/v1/auth/manual/conFirmEmail
-
+### Description: 
+    เมื่อสมัครสมาชิกรับ email นำ pin ที่ได้รับมายืนยัน
 ### Form data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
-| email|| NO|
-| pin|| NO|
+| email|email form register for confirm| NO|
+| pin|pin for confirm| NO|
 
 ### Returns:
 ```json
@@ -140,6 +145,8 @@
 
 ## [x] 0.4 Link User Manual
     POST /api/v1/auth/manual/linkUser
+### Description: 
+    เพิม Username password บัญชีเข้าสู่ระบบประเภท Manual กรณีเข้าสู่ระบบแบบอื่นไว้แล้ว
 ### Headers:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
@@ -147,8 +154,8 @@
 ### Form Data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
-| username|| NO|
-| password|| NO|
+| username|username for login| NO|
+| password|password for login| NO|
 
 ### Returns:
 ```json
@@ -184,9 +191,10 @@
 }
 ```
 
-
 ## [x] 0.5 Unlink User Manual
-    POST /api/v1/auth/manual/unLinkUser
+    POST /api/v1/auth/manual/unlinkUser
+### Description: 
+    เพิม Username password บัญชีเข้าสู่ระบบประเภท Manual กรณีเข้าสู่ระบบแบบอื่นไว้แล้ว
 ### Headers:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
@@ -194,8 +202,8 @@
 ### Form data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
-| username|| NO|
-| password|| NO|
+| username|username form register | NO|
+| password|password form register | NO|
 
 ### Returns:
 ```json
@@ -234,6 +242,8 @@
 
 ## [x] 0.6 User Change Password
     POST /api/v1/auth/manual/changePassword
+### Description: 
+    เปลี่ยน password กรณีอยู่ในระบบแล้ว และมีข้อมูลบัญชี Manual
 ### Headers:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
@@ -241,8 +251,8 @@
 ### Form Data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
-|oldPassword|| NO|
-|newPassword|| NO|
+|oldPassword|oldPassword form register | NO|
+|newPassword|newPassword | NO|
 ### Returns:
 ```json
 {
@@ -281,6 +291,8 @@
 
 ## [x] 0.7 User forgot Password
     POST /api/v1/auth/manual/forgotPassword
+### Description: 
+    ส่งอีเมลย์เพื่อข้อแก้ไขรหัสผ่าน กรณีลืมรหัสผ่าน
 ### Headers:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
@@ -288,7 +300,7 @@
 ### Form data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
-| email|| NO|
+| email|email for reset password| NO|
 
 ### Returns:
 ```json
@@ -316,6 +328,8 @@
 
 ## [x] 0.8 Login Google
     POST /api/v1/auth/google/login
+### Description: 
+    เข้าสู่ระบบด้วยบัญชี google แล้วนำ googleId มาเข้าสู่ระบบเกมส์
 ### Form data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
@@ -358,19 +372,17 @@
 }
 ```
 ## [x] 0.9 Register Google
-    POST /api/v1/google/register
-### Headers:
-| Field | Description | Optional |
-| ------ | ----------------------------------|---------|
-| `Authorization` | Access token| No|
+    POST /api/v1/auth/google/register
+### Description: 
+    สมัครสมาชิกเพื่อเข้าสู่ระบบ โดย auth google แล้วเข้าสู่ระบบ 
 ### Form data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
-| googleId| user Id||
-| googleEmail | ||
-| name | ||
-| tel | ||
-| dateOfBirth| ||
+| googleId| googleId form auth|NO|
+| googleEmail |google email form auth ||
+| name | name form user ||
+| tel| |tel number 10 character |
+| dateOfBirth|dateOfBirth format dd/mm/yy||
 ### Returns:
 ```json
 {
@@ -406,6 +418,8 @@
 
 ## [x] 0.10 Link User Google
     POST /api/v1/auth/google/linkUser
+### Description: 
+    ผูกบัญชี  auth google แล้วกรณีเข้าสู่ระบบประเภทอื่นแล้ว
 ### Headers:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
@@ -452,6 +466,8 @@
 
 ## [x] 0.11 Unlink User Google
     POST /api/v1/auth/google/linkUser
+### Description: 
+    ยกเลิกผูกบัญชี  auth google 
 ### Headers:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
@@ -497,6 +513,8 @@
 
 ## [x] 0.12 Login Facebook
     POST /api/v1/auth/facebook/login
+### Description: 
+    เข้าสู่ระบบ โดยใช้บัญชี auth facebook
 ### Form data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
@@ -573,8 +591,8 @@
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
 | userId| user Id||
-| facebookId| google Id||
-| facebookEmail| email Google | |
+| facebookId| facebook Id||
+| facebookEmail|facebook email  | |
 ### Return:
 ``` json
 {
@@ -600,7 +618,7 @@
 
 
 ## [x] 0.15 Unlink User Facebook
-    POST /api/v1/auth/facebook/unLinkUser
+    POST /api/v1/auth/facebook/unlinkUser
 ### Headers:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
@@ -691,9 +709,9 @@
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
 | userId| user Id||
-| os | |NO|
-| deviceId | |NO|
-| deviceName | |NO|
+| os | os device |NO|
+| deviceId |device Id|NO|
+| deviceName |device name |NO|
 ### Return:
 ``` json
 {
@@ -741,9 +759,9 @@
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
 | userId| user Id||
-| os | |NO|
-| deviceId | |NO|
-| deviceName | |NO|
+| os |os |NO|
+| deviceId |deviceId |NO|
+| deviceName |deviceName |NO|
 ### Return:
 ``` json
 {
@@ -852,11 +870,13 @@
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
 | `Authorization` | Access token| No|
-### Form Data:
-| email | ||
-| name | ||
-| tel | ||
-| dateOfBirth| ||
+### Form data:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| name|| |
+| email|||
+| tel|| |
+| dateOfBirth|| |
 ### Return:
 ``` json
 {
@@ -884,6 +904,10 @@
 ## [x] 0.22 Logout
     GET /api/v1/auth/logout
 ### Headers:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| `Authorization` | Access token| No|
+### Paramas:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
 | id | User Id| No|
