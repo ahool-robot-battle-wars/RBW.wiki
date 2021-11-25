@@ -374,7 +374,7 @@
 ## [x] 0.9 Register Google
     POST /api/v1/auth/google/register
 ### Description: 
-    สมัครสมาชิกเพื่อเข้าสู่ระบบ โดย auth google แล้วเข้าสู่ระบบ 
+    สมัครสมาชิกเพื่อเข้าสู่ระบบ โดยใช้ auth google 
 ### Form data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
@@ -547,14 +547,16 @@
 
 ## [x] 0.13 Register Facebook
     POST /api/v1/auth/facebook/register
+### Description: 
+    สมัครสมาชิกเพื่อเข้าสู่ระบบ โดยใช้ auth facebook
 ### Form data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
-| googleId | |NO|
-| googleEmail | |NO|
+| facebookId | |NO|
+| fasEmail | |NO|
 | name | |NO|
-| tel | ||
-| dateOfBirth| ||
+| tel| |tel number 10 character |
+| dateOfBirth|dateOfBirth format dd/mm/yy||
 ### Returns:
 ```json
 {
@@ -583,6 +585,8 @@
 
 ## [x] 0.14 Link User Facebook
     POST /api/v1/auth/facebook/linkUser
+### Description: 
+    ผูกบัญชี  auth facebook แล้วกรณีเข้าสู่ระบบประเภทอื่นแล้ว
 ### Headers:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
@@ -619,6 +623,8 @@
 
 ## [x] 0.15 Unlink User Facebook
     POST /api/v1/auth/facebook/unlinkUser
+### Description: 
+    ยกเลิกผูกบัญชี  auth facebook
 ### Headers:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
@@ -662,7 +668,9 @@
 }
 ```
 ## [x] 0.16 Login Guest
-    POST /api/v1/auth/guest/loginOrRegiser
+    POST /api/v1/auth/guest/loginOrRegister
+### Description: 
+    เข้าสู่ระบบในรูปแบบ Guest โดยใช้ข้อมูล os,deviceId และ deviceName 
 ### Form data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
@@ -700,6 +708,8 @@
 
 ## [x] 0.17 Link User Guest
     POST /api/v1/linkUser/guest
+### Description: 
+    เชื่อมต่อบัญชีผู้ใช้งานในระบบ Guest 
 ### Headers:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
@@ -751,6 +761,8 @@
 
 ## [x] 0.18 Unlink User Guest
     POST /api/v1/auth/guest/unLinkUser
+### Description: 
+    ยกเลิกบัญชีผู้ใช้งานในระบบ Guest 
 ### Headers:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
@@ -802,6 +814,8 @@
 
 ## [x] 0.19 RefreshToken
     GET /api/v1/auth/refreshToken
+### Description: 
+    Refresh Token
 ### Headers:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
@@ -838,6 +852,8 @@
 
 ## [x] 0.20 profile
     GET /api/v1/auth/profile
+### Description: 
+    ดูข้อมูล Profile
 ### Headers:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
@@ -854,9 +870,9 @@
             "password":"",
            "email":"atsananwichain@hotmail.com",
            "googleId" : "103012409061888563170",
-           "emailGoogle" : "sanan48@gmail.com",
+           "googleEmail" : "sanan48@gmail.com",
            "facebookId" : "592696988706548",
-           "emailGoogle" : "atsananwichain2019@gmail.com",
+           "facebookEmail" : "atsananwichain2019@gmail.com",
         }
      },
     "isSuccess": true,
@@ -873,10 +889,10 @@
 ### Form data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
-| name|| |
-| email|||
-| tel|| |
-| dateOfBirth|| |
+| name| name user| |
+| email|email register||
+| tel| |tel number 10 character |
+| dateOfBirth|dateOfBirth format dd/mm/yy||
 ### Return:
 ``` json
 {
