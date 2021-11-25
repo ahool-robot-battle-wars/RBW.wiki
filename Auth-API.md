@@ -513,7 +513,7 @@
 ### Form data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
-| facebookId | |NO|
+| facebookId |facebookId form auth|NO|
 ### Returns:
 ```json
 {
