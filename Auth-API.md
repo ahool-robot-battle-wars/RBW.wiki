@@ -328,7 +328,7 @@
 ### Form data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
-| googleId | |NO|
+| googleId |google Id|NO|
 ### Returns:
 ```json
 {
