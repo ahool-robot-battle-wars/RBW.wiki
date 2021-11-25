@@ -57,7 +57,7 @@
 | username |username 8 character |NO|
 | password | set password 8 character text,number and special character|NO|
 | name |name|No|
-| tel| |tel number 10 character |
+| tel|tel number 10 character ||
 | dateOfBirth|dateOfBirth format dd/mm/yy||
 ### Returns Success:
 ```json
