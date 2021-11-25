@@ -293,10 +293,7 @@
     POST /api/v1/auth/manual/forgotPassword
 ### Description: 
     ส่งอีเมลย์เพื่อข้อแก้ไขรหัสผ่าน กรณีลืมรหัสผ่าน
-### Headers:
-| Field | Description | Optional |
-| ------ | ----------------------------------|---------|
-| `Authorization` | Access token| No|
+
 ### Form data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
@@ -891,7 +888,7 @@
 | ------ | ----------------------------------|---------|
 | name| name user| |
 | email|email register||
-| tel| |tel number 10 character |
+| tel|tel number 10 character | |
 | dateOfBirth|dateOfBirth format dd/mm/yy||
 ### Return:
 ``` json
