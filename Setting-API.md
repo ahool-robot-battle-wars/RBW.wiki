@@ -21,7 +21,7 @@
 ```json
 {
     "data": {
-         "error":"Fail " 
+         "error":"Fail Return Setting Backend" 
     },
    "isSuccess": true,
   "message":"Fail Return Setting Backend"
@@ -38,6 +38,62 @@
 {
     "data":{
            "settingGame":{
+            },
+    },
+    "isSuccess": true,
+    "message":"success Return Setting Backend"
+}
+```
+
+### Returns Fali:
+```json
+{
+    "data": {
+         "error":"Setting Backend Not Found" 
+    },
+   "isSuccess": false,
+   "message":"Fail Return Setting Backend"
+}
+```
+
+## [x] 1.3 Setting Language Backend
+    GET /api/v1/settingLanguage/backend
+### Description: 
+    เรียกข้อมูล Setting ภาษาให้ Backend 
+
+### Returns:
+```json
+{
+    "data":{
+           "settingBackend":{
+            },
+    },
+    "isSuccess": true,
+    "message":"success Return Setting Backend"
+}
+```
+
+### Returns Fali:
+```json
+{
+    "data": {
+         "error":"Fail Return Setting Backend" 
+    },
+   "isSuccess": true,
+  "message":"Fail Return Setting Backend"
+}
+```
+
+## [x] 1.4 Setting Language Game
+    GET /api/v1/settingLanguage/game
+### Description: 
+    เรียกข้อมูล Setting ภาษาจาก Game 
+
+### Returns:
+```json
+{
+    "data":{
+           "settingLanguageGame":{
             },
     },
     "isSuccess": true,
