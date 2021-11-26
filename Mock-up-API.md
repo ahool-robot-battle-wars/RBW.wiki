@@ -1,10 +1,13 @@
 # 2. Mockup API.
 
-## [x] 1.1 Mockup
+## [x] 2.1 Mockup
     GET /api/v1/mockup/{id}
 ### Description: 
     เรียกข้อมูล mockup
-
+### Params:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| id|id for request| NO|
 ### Returns:
 ```json
 {
