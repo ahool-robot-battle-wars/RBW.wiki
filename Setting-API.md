@@ -17,7 +17,7 @@
 }
 ```
 
-### Returns Fali:
+### Returns Fail:
 ```json
 {
     "data": {
@@ -45,7 +45,7 @@
 }
 ```
 
-### Returns Fali:
+### Returns Fail:
 ```json
 {
     "data": {
@@ -73,7 +73,7 @@
 }
 ```
 
-### Returns Fali:
+### Returns Fail:
 ```json
 {
     "data": {
@@ -101,7 +101,7 @@
 }
 ```
 
-### Returns Fali:
+### Returns Fail:
 ```json
 {
     "data": {
