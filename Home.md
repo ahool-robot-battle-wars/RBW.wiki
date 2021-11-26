@@ -1,4 +1,4 @@
-Welcome to the Robot Battle Ware wiki!
+Welcome to the Robot Battle Wars wiki!
 #  API Overviews
 
 ***
