@@ -42,7 +42,7 @@
     "data": {
          "error":"username or password Invalid" 
     },
-   "isSuccess": true,
+   "isSuccess": false,
    "message":"Fail Login with Manual"
 }
 ```
@@ -91,7 +91,7 @@
     "data": {
      "error":"username,email,password is required" 
     },
-   "isSuccess": true,
+   "isSuccess": false,
    "message":"Fail Register with Manual"
 }
 ```
@@ -186,7 +186,7 @@
      "error":"username,password is already",
      "code":400
     },
-   "isSuccess": true,
+   "isSuccess": false,
    "message":"Fail Link User with Manual"
 }
 ```
@@ -234,7 +234,7 @@
      "error":"Cannot Unlink Manual You have 1 type login",
      "code":403
     },
-   "isSuccess": true,
+   "isSuccess": false,
    "message":"Fail Unlink with Manual"
 }
 ```
@@ -282,7 +282,7 @@
      "error":"Cannot Unlink Manual You have 1 type login",
      "code":403
     },
-   "isSuccess": true,
+   "isSuccess": false,
    "message":"Fail Unlink with Manual"
 }
 ```
@@ -303,7 +303,7 @@
     "data":{
         
      },
-    "isSuccess": true,
+    "isSuccess": false,
     "message":"Please Recive Your Email For Reset Password"
 }
 ```
@@ -350,7 +350,7 @@
                 "lastLogin":""
            } 
     },
-    "isSuccess": true,
+    "isSuccess": false,
     "message":"success Login with google"
 }
 ```
@@ -406,7 +406,7 @@
      "error":"Google Id is Already.",
      "code":404 
     },
-   "isSuccess": true,
+   "isSuccess": false,
    "message":"Fail Login with Google"
 }
 ```
@@ -451,11 +451,11 @@
 ```json
 {
     "data": {
-     "error":"Facebook Id is Already.",
-     "code":404 
+     "error":"Google Id is Already.",
+     "code":400 
     },
-   "isSuccess": true,
-   "message":"Fail Login with Google"
+   "isSuccess": false,
+   "message":"Fail Link with Google"
 }
 ```
 
@@ -501,7 +501,7 @@
      "error":"Facebook Id is Not Found.",
      "code":404 
     },
-   "isSuccess": true,
+   "isSuccess": false,
    "message":"Fail unlink Facebook"
 }
 ```
@@ -577,6 +577,17 @@
     "message":"success Register with Facebook"
 }
 ```
+### Returns Fali:
+```json
+{
+    "data": {
+     "error":"Facebook Id is Already.",
+     "code":400 
+    },
+   "isSuccess": false,
+   "message":"Fail Link with Facebook"
+}
+```
 
 ## [x] 0.14 Link User Facebook
     POST /api/v1/auth/facebook/linkUser
@@ -612,6 +623,17 @@
     "isSuccess": true,
     "message":"Success Link Facebook"
 
+}
+```
+### Returns Fali:
+```json
+{
+    "data": {
+     "error":"Facebook Id is Not Found.",
+     "code":404
+    },
+   "isSuccess": false,
+   "message":"Fail unlink Facebook"
 }
 ```
 
@@ -658,7 +680,7 @@
      "error":"Google Id is Not Found.",
      "code":404 
     },
-   "isSuccess": true,
+   "isSuccess": false,
    "message":"Fail unlink Google"
 }
 ```
@@ -749,7 +771,7 @@
      "error":"deviceId is Already.",
      "code":404 
     },
-   "isSuccess": true,
+   "isSuccess": false,
    "message":"Fail unlink Guesr"
 }
 ```
@@ -801,7 +823,7 @@
      "error":"Device Id is Not Found.",
      "code":404 
     },
-   "isSuccess": true,
+   "isSuccess": false,
    "message":"Fail unlink Guest"
 }
 ```
