@@ -28,6 +28,6 @@
          "error":"mockupId Not Found", 
     },
    "isSuccess": false,
-  "message":"Fail Return Setting Backend"
+  "message":"Fail Return Mockup"
 }
 ```
