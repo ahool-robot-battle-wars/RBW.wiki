@@ -376,7 +376,7 @@
 | googleId| googleId form auth|NO|
 | googleEmail |google email form auth ||
 | name | name form user ||
-| tel| |tel number 10 character |
+| tel| tel number 10 character ||
 | dateOfBirth|dateOfBirth format dd/mm/yy||
 ### Returns:
 ```json
