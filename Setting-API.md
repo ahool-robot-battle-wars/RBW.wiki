@@ -23,7 +23,7 @@
     "data": {
          "error":"Fail Return Setting Backend" 
     },
-   "isSuccess": true,
+   "isSuccess": false,
   "message":"Fail Return Setting Backend"
 }
 ```
@@ -79,7 +79,7 @@
     "data": {
          "error":"Fail Return Setting Backend" 
     },
-   "isSuccess": true,
+   "isSuccess": false,
   "message":"Fail Return Setting Backend"
 }
 ```
