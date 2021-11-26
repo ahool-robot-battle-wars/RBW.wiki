@@ -550,7 +550,7 @@
 | facebookId | facebook Id auth |NO|
 | facebookEmail |facebook Email auth |NO|
 | name |facebook name auth||
-| tel| |tel number 10 character |
+| tel| tel number 10 character ||
 | dateOfBirth|dateOfBirth format dd/mm/yy||
 ### Returns:
 ```json
