@@ -422,8 +422,8 @@
 ### Form Data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
-| userId| user Id||
-| googleId| google Id||
+| userId| user Id|No|
+| googleId| google Id|No|
 | googleEmail| email Google | |
 ### Return:
 ``` json
@@ -470,8 +470,8 @@
 ### Form Data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
-| userId| user Id||
-| googleId| google Id||
+| userId| user Id|No|
+| googleId| google Id|No|
 ### Return:
 ``` json
 {
@@ -600,9 +600,9 @@
 ### Form Data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
-| userId| user Id||
-| facebookId| facebook Id||
-| facebookEmail|facebook Email  | |
+| userId| user Id|No|
+| facebookId| facebook Id|No|
+
 ### Return:
 ``` json
 {
@@ -649,8 +649,8 @@
 ### Headers:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
-| userId| user Id||
-| facebookId| facebook Id||
+| userId| user Id|No|
+| facebookId| facebook Id|No|
 ### Return:
 ``` json
 {
