@@ -131,7 +131,7 @@
            }  
      },
     "isSuccess": true,
-    "message":"Please Recive Your Email For Reset Password"
+    "message":"Success Confirm Pin User Manual"
 }
 ```
 
