@@ -100,7 +100,7 @@
 }
 ```
 ## [x] 0.3 Confirm Email User Manual
-    POST /api/v1/auth/manual/conFirmEmail
+    POST /api/v1/auth/manual/confirmEmail
 ### Description: 
     เมื่อสมัครสมาชิกรับ email นำ pin ที่ได้รับมายืนยัน
 ### Form data:
