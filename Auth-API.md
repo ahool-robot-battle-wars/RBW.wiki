@@ -4,6 +4,8 @@
     POST /api/v1/auth/manual/login
 ### Description: 
     ส่ง username password ที่สมัครไว้แล้ว เพื่อเข้าสู่ระบบ 
+### Status: 
+    Waitting Check 
 ### Form data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
@@ -50,6 +52,8 @@
     POST /api/v1/auth/manual/register
 ### Description: 
     ส่งข้อมูลต่างๆ เพื่อสมัครสมาชิกเพื่อเข้าเกมส์
+### Status: 
+    Waitting Check (สมัครได้แล้วแต่ยังไม่ส่งเมลย์)
 ### Form data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
