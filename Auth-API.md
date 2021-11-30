@@ -103,6 +103,8 @@
     POST /api/v1/auth/manual/confirmEmail
 ### Description: 
     เมื่อสมัครสมาชิกรับ email นำ pin ที่ได้รับมายืนยัน
+### Status: 
+    Waitting Check 
 ### Form data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
@@ -329,6 +331,8 @@
     POST /api/v1/auth/google/login
 ### Description: 
     เข้าสู่ระบบด้วยบัญชี google แล้วนำ googleId มาเข้าสู่ระบบเกมส์
+### Status: 
+    Waitting Check 
 ### Form data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
@@ -373,7 +377,9 @@
 ## [x] 0.9 Register Google
     POST /api/v1/auth/google/register
 ### Description: 
-    สมัครสมาชิกเพื่อเข้าสู่ระบบ โดยใช้ auth google 
+    สมัครสมาชิกเพื่อเข้าสู่ระบบ โดยใช้ auth google
+### Status: 
+    Waitting Check (สมัครได้แล้วแต่ยังไม่ส่งเมลย์) 
 ### Form data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
