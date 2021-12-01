@@ -104,7 +104,7 @@
 ### Description: 
     เมื่อสมัครสมาชิกรับ email นำ pin ที่ได้รับมายืนยัน
 ### Status: 
-    Waitting Check 
+    Waitting Check(ยังส่งเมลย์ไม่ได้) 
 ### Form data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
@@ -520,6 +520,8 @@
     POST /api/v1/auth/facebook/login
 ### Description: 
     เข้าสู่ระบบ โดยใช้บัญชี auth facebook
+### Status: 
+    Waitting Check 
 ### Form data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
@@ -554,6 +556,8 @@
     POST /api/v1/auth/facebook/register
 ### Description: 
     สมัครสมาชิกเพื่อเข้าสู่ระบบ โดยใช้ auth facebook
+### Status: 
+    Waitting Check 
 ### Form data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
