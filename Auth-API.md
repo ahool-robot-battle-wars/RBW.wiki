@@ -946,8 +946,6 @@
 ```
 
 
-
-
 ## [x] 0.22 Logout
     GET /api/v1/auth/logout
 ### Headers:
@@ -966,5 +964,46 @@
      },
     "isSuccess": true,
     "message":"Success Logout"
+}
+```
+
+## [x] 0.23 Linkemail
+    POST /api/v1/auth/manual/linkEmail
+### Headers:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| `Authorization` | Access token| No|
+### Paramas:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| email | Email| No|
+### Return:
+``` json
+{
+    "data": {
+
+     },
+    "isSuccess": true,
+    "message":"Success Link User Email"
+}
+```
+## [x] 0.23 Linkemail
+    POST /api/v1/auth/manual/unLinkEmail
+### Headers:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| `Authorization` | Access token| No|
+### Paramas:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| email | Email| No|
+### Return:
+``` json
+{
+    "data": {
+
+     },
+    "isSuccess": true,
+    "message":"Success Unlink User Email"
 }
 ```
