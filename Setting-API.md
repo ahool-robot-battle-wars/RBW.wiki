@@ -31,7 +31,7 @@
 ## [x] 1.2 Setting App1
     GET /api/v1/settingApp1
 ### Description: 
-    เรียกข้อมูล Setting จาก Backend App1
+    เรียกข้อมูล Setting จาก App1
 
 ### Returns:
 ```json
