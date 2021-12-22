@@ -987,7 +987,7 @@
     "message":"Success Link User Email"
 }
 ```
-## [x] 0.23 Linkemail
+## [x] 0.23 Uninkemail
     POST /api/v1/auth/manual/unLinkEmail
 ### Headers:
 | Field | Description | Optional |
@@ -1005,5 +1005,46 @@
      },
     "isSuccess": true,
     "message":"Success Unlink User Email"
+}
+```
+
+## [x] 0.24 Guest Register Or Login 
+    POST /api/v1/auth/guest/registerOrlogin
+### Headers:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+### Paramas:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| deviceUdid | deviceUdid| No|
+| deviceUdid | Name| No|
+### Return:
+``` json
+{
+    "isSuccess": true,
+    "message": "success Login with Guest",
+    "data": {
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdXRob3JpemVkIjp0cnVlLCJsYXN0VHlwZUxvZ2luIjoiZ3Vlc3QiLCJ1c2VySWQiOiI2MWMxODUxMWZhMmMxMGM1NzlhOTU0MjcifQ.efUx4iuw9vGQwoXQJUYXEqyHUNDvl7XK_PhYPJkq3K4",
+        "user": {
+            "_id": "61c18511fa2c10c579a95427",
+            "isVerified": false,
+            "pin": "",
+            "tel": "",
+            "email": "",
+            "password": "",
+            "name": "",
+            "username": "",
+            "facebookId": "",
+            "facebookEmail": "",
+            "googleId": "",
+            "googleEmail": "",
+            "dateOfBirth": "",
+            "lastTypeLogin": "guest",
+            "deviceUdid": "xxxxxxx",
+            "deviceName": "xxxxxxx",
+            "lastLogin": "2021-12-21T08:18:10.866Z",
+            "verifyDate": "0001-01-01T00:00:00Z"
+        }
+    }
 }
 ```
