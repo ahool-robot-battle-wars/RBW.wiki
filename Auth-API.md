@@ -709,6 +709,7 @@
 | ------ | ----------------------------------|---------|
 | deviceUdid | deviceUdid| No|
 | deviceUdid | Name| No|
+| os | os device |NO|
 ### Return:
 ``` json
 {
@@ -740,60 +741,7 @@
 }
 ```
 
-## [x] 0.17 Link User Guest
-    POST /api/v1/linkUser/guest
-### Description: 
-    เชื่อมต่อบัญชีผู้ใช้งานในระบบ Guest 
-### Headers:
-| Field | Description | Optional |
-| ------ | ----------------------------------|---------|
-| `Authorization` | Access token| No|
-
-### Form Data:
-| Field | Description | Optional |
-| ------ | ----------------------------------|---------|
-| userId| user Id||
-| os | os device |NO|
-| deviceId |device Id|NO|
-| deviceName |device name |NO|
-### Return:
-``` json
-{
-    "data": {
-          "user":{
-           "id":"619b824bcdc4c75037362955",
-           "name" : "อัศนันท์ วิเชียร",
-           "tel" : "0866847336",
-           "dateOfBirth" : "05/16/1993",
-           "email":"atsananwichain@hotmail.com",
-           "username":"atsanan",
-           "googleId" : "103012409061888563170",
-           "googleEmail" : "sanan48@gmail.com",
-           "facebookId" : "592696988706548",
-           "facebookEmail" : "atsananwichain2019@gmail.com",
-           "os":"",
-           "deviceId":"",
-           "deviceName":""
-        },
-     },
-    "isSuccess": true,
-    "message":"Success Link Guest"
-
-}
-```
-### Returns Fali:
-```json
-{
-    "data": {
-     "error":"deviceId is Already.",
-     "code":404 
-    },
-   "isSuccess": false,
-   "message":"Fail unlink Guesr"
-}
-```
-
-## [x] 0.18 Unlink User Guest
+## [x] 0.17 Unlink User Guest
     POST /api/v1/auth/guest/unLinkUser
 ### Description: 
     ยกเลิกบัญชีผู้ใช้งานในระบบ Guest 
@@ -846,7 +794,7 @@
 ```
 
 
-## [x] 0.19 RefreshToken
+## [x] 0.18 RefreshToken
     GET /api/v1/auth/refreshToken
 ### Description: 
     Refresh Token
@@ -884,7 +832,7 @@
 }
 ```
 
-## [x] 0.20 profile
+## [x] 0.19 profile
     GET /api/v1/auth/profile
 ### Description: 
     ดูข้อมูล Profile
@@ -914,7 +862,7 @@
 }
 ```
 
-## [x] 0.21 Update Profile
+## [x] 0.20 Update Profile
     GET /api/v1/auth/updateProfile
 ### Headers:
 | Field | Description | Optional |
@@ -949,7 +897,7 @@
 ```
 
 
-## [x] 0.22 Logout
+## [x] 0.21 Logout
     GET /api/v1/auth/logout
 ### Headers:
 | Field | Description | Optional |
