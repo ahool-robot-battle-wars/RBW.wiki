@@ -698,42 +698,45 @@
    "message":"Fail unlink Google"
 }
 ```
-## [x] 0.16 Login Guest
-    POST /api/v1/auth/guest/loginOrRegister
-### Description: 
-    เข้าสู่ระบบในรูปแบบ Guest โดยใช้ข้อมูล os,deviceId และ deviceName 
-### Form data:
+
+## [x] 0.16 Guest Register Or Login 
+    POST /api/v1/auth/guest/registerOrlogin
+### Headers:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
-| os | |NO|
-| deviceId | |NO|
-| deviceName | |NO|
-### Returns Success:
-```json
+### Paramas:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| deviceUdid | deviceUdid| No|
+| deviceUdid | Name| No|
+### Return:
+``` json
 {
-    "data": {
-            "token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im5hdHRhcG9uLnJAbGl2ZS5jb20iLCJpZCI6IjViMmN...",
-            "user":{
-                "_id":"619b824bcdc4c75037362955",
-                "name" : "อัศนันท์ วิเชียร",
-                "tel" : "0866847336",
-                "dateOfBirth" : "05/16/1993",
-                "email":"atsananwichain@hotmail.com",
-                "username":"atsanan",
-                "googleId" : "103012409061888563170",
-                "googleEmail" : "sanan48@gmail.com",
-                "facebookId" : "592696988706548",
-                "facebookEmail" : "atsananwichain2019@gmail.com",
-                "isVerified":false,
-                "verifiedDate":"",
-                "lastLogin":"",
-                "os":"",
-                "deviceId":"",
-                "deviceName":""
-           } 
-    },
     "isSuccess": true,
-    "message":"success Login with Facebook"
+    "message": "success Login with Guest",
+    "data": {
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdXRob3JpemVkIjp0cnVlLCJsYXN0VHlwZUxvZ2luIjoiZ3Vlc3QiLCJ1c2VySWQiOiI2MWMxODUxMWZhMmMxMGM1NzlhOTU0MjcifQ.efUx4iuw9vGQwoXQJUYXEqyHUNDvl7XK_PhYPJkq3K4",
+        "user": {
+            "_id": "61c18511fa2c10c579a95427",
+            "isVerified": false,
+            "pin": "",
+            "tel": "",
+            "email": "",
+            "password": "",
+            "name": "",
+            "username": "",
+            "facebookId": "",
+            "facebookEmail": "",
+            "googleId": "",
+            "googleEmail": "",
+            "dateOfBirth": "",
+            "lastTypeLogin": "guest",
+            "deviceUdid": "xxxxxxx",
+            "deviceName": "xxxxxxx",
+            "lastLogin": "2021-12-21T08:18:10.866Z",
+            "verifyDate": "0001-01-01T00:00:00Z"
+        }
+    }
 }
 ```
 
@@ -1005,46 +1008,5 @@
      },
     "isSuccess": true,
     "message":"Success Unlink User Email"
-}
-```
-
-## [x] 0.24 Guest Register Or Login 
-    POST /api/v1/auth/guest/registerOrlogin
-### Headers:
-| Field | Description | Optional |
-| ------ | ----------------------------------|---------|
-### Paramas:
-| Field | Description | Optional |
-| ------ | ----------------------------------|---------|
-| deviceUdid | deviceUdid| No|
-| deviceUdid | Name| No|
-### Return:
-``` json
-{
-    "isSuccess": true,
-    "message": "success Login with Guest",
-    "data": {
-        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdXRob3JpemVkIjp0cnVlLCJsYXN0VHlwZUxvZ2luIjoiZ3Vlc3QiLCJ1c2VySWQiOiI2MWMxODUxMWZhMmMxMGM1NzlhOTU0MjcifQ.efUx4iuw9vGQwoXQJUYXEqyHUNDvl7XK_PhYPJkq3K4",
-        "user": {
-            "_id": "61c18511fa2c10c579a95427",
-            "isVerified": false,
-            "pin": "",
-            "tel": "",
-            "email": "",
-            "password": "",
-            "name": "",
-            "username": "",
-            "facebookId": "",
-            "facebookEmail": "",
-            "googleId": "",
-            "googleEmail": "",
-            "dateOfBirth": "",
-            "lastTypeLogin": "guest",
-            "deviceUdid": "xxxxxxx",
-            "deviceName": "xxxxxxx",
-            "lastLogin": "2021-12-21T08:18:10.866Z",
-            "verifyDate": "0001-01-01T00:00:00Z"
-        }
-    }
 }
 ```
