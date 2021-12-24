@@ -1,7 +1,7 @@
 # 1. Setting API.
 
 ## [x] 1.1 Setting Backend
-    GET /api/v1/setting/backend
+    GET /api/v1/settingBackend
 ### Description: 
     เรียกข้อมูล Setting ให้ Backend 
 
