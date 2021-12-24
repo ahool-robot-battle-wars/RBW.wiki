@@ -1,6 +1,6 @@
-# 2. Mockup API.
+# B. Mockup API.
 
-## [x] 2.1 Mockup
+## [x] B-001 Mockup
     GET /api/v1/mockup/{id}
 ### Description: 
     เรียกข้อมูล mockup
