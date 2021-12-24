@@ -1,6 +1,6 @@
-# 0. Authentication API.
+# A. Authentication API.
 
-## [x] 0.1 Login Manual
+## [x] A-001 Login Manual
     POST /api/v1/auth/manual/login
 ### Description: 
     ส่ง username password ที่สมัครไว้แล้ว เพื่อเข้าสู่ระบบ 
@@ -48,7 +48,7 @@
    "message":"Fail Login with Manual"
 }
 ```
-## [x] 0.2 Register Manual
+## [x] A-002 Register Manual
     POST /api/v1/auth/manual/register
 ### Description: 
     ส่งข้อมูลต่างๆ เพื่อสมัครสมาชิกเพื่อเข้าเกมส์
@@ -99,7 +99,7 @@
    "message":"Fail Register with Manual"
 }
 ```
-## [x] 0.3 Confirm Email User Manual
+## [x] A-003 Confirm Email User Manual
     POST /api/v1/auth/manual/confirmEmail
 ### Description: 
     เมื่อสมัครสมาชิกรับ email นำ pin ที่ได้รับมายืนยัน
@@ -149,7 +149,7 @@
 }
 ```
 
-## [x] 0.4 Link User Manual
+## [x] A-004 Link User Manual
     POST /api/v1/auth/manual/linkUser
 ### Description: 
     เพิม Username password บัญชีเข้าสู่ระบบประเภท Manual กรณีเข้าสู่ระบบแบบอื่นไว้แล้ว
@@ -197,7 +197,7 @@
 }
 ```
 
-## [x] 0.5 Unlink User Manual
+## [x] A-005 Unlink User Manual
     POST /api/v1/auth/manual/unlinkUser
 ### Description: 
     เพิม Username password บัญชีเข้าสู่ระบบประเภท Manual กรณีเข้าสู่ระบบแบบอื่นไว้แล้ว
@@ -246,7 +246,7 @@
 ```
 
 
-## [x] 0.6 User Change Password
+## [x] A-006 User Change Password
     POST /api/v1/auth/manual/changePassword
 ### Description: 
     เปลี่ยน password กรณีอยู่ในระบบแล้ว และมีข้อมูลบัญชี Manual
@@ -293,7 +293,7 @@
 }
 ```
 
-## [x] 0.7 User forgot Password
+## [x] A-007 User forgot Password
     POST /api/v1/auth/manual/forgotPassword
 ### Description: 
     ส่งอีเมลย์เพื่อข้อแก้ไขรหัสผ่าน กรณีลืมรหัสผ่าน
@@ -327,7 +327,7 @@
 ```
 
 
-## [x] 0.8 Login Google
+## [x] A-008 Login Google
     POST /api/v1/auth/google/login
 ### Description: 
     เข้าสู่ระบบด้วยบัญชี google แล้วนำ googleId มาเข้าสู่ระบบเกมส์
@@ -374,7 +374,7 @@
    "message":"Fail Login with Google"
 }
 ```
-## [x] 0.9 Register Google
+## [x] A-009 Register Google
     POST /api/v1/auth/google/register
 ### Description: 
     สมัครสมาชิกเพื่อเข้าสู่ระบบ โดยใช้ auth google
@@ -421,7 +421,7 @@
 }
 ```
 
-## [x] 0.10 Link User Google
+## [x] A-010 Link User Google
     POST /api/v1/auth/google/linkUser
 ### Description: 
     ผูกบัญชี  auth google แล้วกรณีเข้าสู่ระบบประเภทอื่นแล้ว
@@ -469,7 +469,7 @@
 }
 ```
 
-## [x] 0.11 Unlink User Google
+## [x] A-011 Unlink User Google
     POST /api/v1/auth/google/linkUser
 ### Description: 
     ยกเลิกผูกบัญชี  auth google 
@@ -516,7 +516,7 @@
 }
 ```
 
-## [x] 0.12 Login Facebook
+## [x] A-012 Login Facebook
     POST /api/v1/auth/facebook/login
 ### Description: 
     เข้าสู่ระบบ โดยใช้บัญชี auth facebook
@@ -552,7 +552,7 @@
 }
 ```
 
-## [x] 0.13 Register Facebook
+## [x] A-013 Register Facebook
     POST /api/v1/auth/facebook/register
 ### Description: 
     สมัครสมาชิกเพื่อเข้าสู่ระบบ โดยใช้ auth facebook
@@ -603,7 +603,7 @@
 }
 ```
 
-## [x] 0.14 Link User Facebook
+## [x] A-014 Link User Facebook
     POST /api/v1/auth/facebook/linkUser
 ### Description: 
     ผูกบัญชี  auth facebook แล้วกรณีเข้าสู่ระบบประเภทอื่นแล้ว
@@ -652,7 +652,7 @@
 ```
 
 
-## [x] 0.15 Unlink User Facebook
+## [x] A-015 Unlink User Facebook
     POST /api/v1/auth/facebook/unlinkUser
 ### Description: 
     ยกเลิกผูกบัญชี  auth facebook
@@ -699,7 +699,7 @@
 }
 ```
 
-## [x] 0.16 Guest Register Or Login 
+## [x] A-016 Guest Register Or Login 
     POST /api/v1/auth/guest/registerOrlogin
 ### Headers:
 | Field | Description | Optional |
@@ -741,7 +741,7 @@
 }
 ```
 
-## [x] 0.17 Unlink User Guest
+## [x] A-017 Unlink User Guest
     POST /api/v1/auth/guest/unLinkUser
 ### Description: 
     ยกเลิกบัญชีผู้ใช้งานในระบบ Guest 
@@ -794,7 +794,7 @@
 ```
 
 
-## [x] 0.18 RefreshToken
+## [x] A-018 RefreshToken
     GET /api/v1/auth/refreshToken
 ### Description: 
     Refresh Token
@@ -832,7 +832,7 @@
 }
 ```
 
-## [x] 0.19 profile
+## [x] A-019 profile
     GET /api/v1/auth/profile
 ### Description: 
     ดูข้อมูล Profile
@@ -862,7 +862,7 @@
 }
 ```
 
-## [x] 0.20 Update Profile
+## [x] A-020 Update Profile
     GET /api/v1/auth/updateProfile
 ### Headers:
 | Field | Description | Optional |
@@ -897,7 +897,7 @@
 ```
 
 
-## [x] 0.21 Logout
+## [x] A-021 Logout
     GET /api/v1/auth/logout
 ### Headers:
 | Field | Description | Optional |
