@@ -1,6 +1,6 @@
-# 1. Setting API.
+# C. Setting API.
 
-## [x] 1.1 Setting Backend
+## [x] C-001 Setting Backend
     GET /api/v1/settingBackend
 ### Description: 
     เรียกข้อมูล Setting ให้ Backend 
@@ -28,7 +28,7 @@
 }
 ```
 
-## [x] 1.2 Setting App1
+## [x] C-002 Setting App1
     GET /api/v1/settingApp1
 ### Description: 
     เรียกข้อมูล Setting จาก App1
@@ -58,7 +58,7 @@
 }
 ```
 
-## [x] 1.3 Setting Language Backend
+## [x] C-003 Setting Language Backend
     GET /api/v1/settingLanguageBackend
 ### Description: 
     เรียกข้อมูล Setting ภาษาให้ Backend 
@@ -88,7 +88,7 @@
 }
 ```
 
-## [x] 1.4 Setting Language App1
+## [x] C-004 Setting Language App1
     GET /api/v1/settingLanguageApp1
 ### Description: 
     เรียกข้อมูล Setting ภาษาจาก App 
