@@ -1,4 +1,4 @@
-# D. Setting API.
+# D. Robot API.
 
 ## [x] D-001 Robots list
      GET /api/v1/robot/list
