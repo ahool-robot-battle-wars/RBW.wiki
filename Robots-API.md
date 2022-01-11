@@ -1,7 +1,7 @@
 # D. Setting API.
 
 ## [x] D-001 Robots list
-     GET /api/v1/robots/list
+     GET /api/v1/robot/list
 ### Description: 
     เรียกข้อมูล Robots
 
@@ -44,8 +44,8 @@
     "isSuccess": true,
     "message": "Return Robots Create ",
     "data": {
-        "robots": {
-"
+        "robot": {
+
         }
     }
 }
@@ -66,7 +66,8 @@
 | modelStageVersion|ทศนิยม| |
 | fileAccessBundles_iOS |part media/ios| |
 | fileAccessBundles_Android |part media/android| |
-| metaData|speed decimal/decimal| NO|
+| metaData|speed decimal/maxHp decimal| NO|
+| isActice|bool| NO|
 
 ### Returns:
 ```json
@@ -74,7 +75,7 @@
     "isSuccess": true,
     "message": "Success Create Robots",
     "data": {
-        "robots": {
+        "robot": {
         }
     }
 }
@@ -95,7 +96,8 @@
 | modelStageVersion|ทศนิยม| |
 | fileAccessBundles_iOS |part media/ios| |
 | fileAccessBundles_Android |part media/android| |
-| metaDat|speed decimal/decimal| NO|
+| metaData|speed decimal/maxHp decimal| NO|
+| isActice|bool| NO|
 
 ### Returns:
 ```json
@@ -103,7 +105,23 @@
     "isSuccess": true,
     "message": "Return Robots",
     "data": {
-        "robots": {
+        "robot": {
+        }
+    }
+}
+```
+
+## [x] D-005 Robots Get
+     GET /api/v1/robots/get/:id
+### Description: 
+    เรียกรายละเอียดข้อมูล Robots
+### Returns:
+```json
+{
+    "isSuccess": true,
+    "message": "Return Robots",
+    "data": {
+        "robot": {
         }
     }
 }
