@@ -1,0 +1,110 @@
+# D. Setting API.
+
+## [x] D-001 Robots list
+     GET /api/v1/robots/list
+### Description: 
+    เรียกข้อมูล Robots
+
+### Returns:
+```json
+{
+    "isSuccess": true,
+    "message": "Return Robots",
+    "data": {
+        "count": 0,
+        "robots": [
+        ],
+        "limit": 10,
+        "page": 1,
+        "perPage": 0
+    }
+}
+```
+
+## [x] D-002 Robots Create
+     POST /api/v1/robots/create
+### Description: 
+    เรียกข้อมูล Robots
+### Json data:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| robotKey|unique key| NO|
+| robotName|Object multi language| NO|
+| robotDetail|Object multi language| NO|
+| fileimageslot1|สี่เหลี่ยมจตุรัส   dir media/images| |
+| modelStageVersion|ทศนิยม| |
+| fileAccessBundles_iOS |part media/ios| |
+| fileAccessBundles_Android |part media/android| |
+| metaData|speed decimal/maxHp decimal| NO|
+| isActice|bool| NO|
+
+### Returns:
+```json
+{
+    "isSuccess": true,
+    "message": "Return Robots Create ",
+    "data": {
+        "robots": {
+"
+        }
+    }
+}
+```
+
+
+## [x] D-002 Robots Create
+     POST /api/v1/robots/create
+### Description: 
+    เรียกข้อมูล Robots
+### Json data:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| robotKey|unique key| NO|
+| robotName|Object multi language| NO|
+| robotDetail|Object multi language| NO|
+| fileimageslot1|สี่เหลี่ยมจตุรัส   dir media/images| |
+| modelStageVersion|ทศนิยม| |
+| fileAccessBundles_iOS |part media/ios| |
+| fileAccessBundles_Android |part media/android| |
+| metaData|speed decimal/decimal| NO|
+
+### Returns:
+```json
+{
+    "isSuccess": true,
+    "message": "Success Create Robots",
+    "data": {
+        "robots": {
+        }
+    }
+}
+```
+
+
+## [x] D-003 Robots Update
+     POST /api/v1/robots/update/:id
+### Description: 
+    เรียกข้อมูล Robots
+### Json data:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| robotKey|unique key| NO|
+| robotName|Object multi language| NO|
+| robotDetail|Object multi language| NO|
+| fileimageslot1|สี่เหลี่ยมจตุรัส   dir media/images| |
+| modelStageVersion|ทศนิยม| |
+| fileAccessBundles_iOS |part media/ios| |
+| fileAccessBundles_Android |part media/android| |
+| metaDat|speed decimal/decimal| NO|
+
+### Returns:
+```json
+{
+    "isSuccess": true,
+    "message": "Return Robots",
+    "data": {
+        "robots": {
+        }
+    }
+}
+```
