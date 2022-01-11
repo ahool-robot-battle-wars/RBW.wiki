@@ -56,7 +56,7 @@
 ## [x] D-003 Robots Update
      POST /api/v1/robots/update/:id
 ### Description: 
-    เรียกข้อมูล Robots
+    แก้ไขข้อมูล Robots
 ### Json data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
