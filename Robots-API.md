@@ -52,35 +52,6 @@
 ```
 
 
-## [x] D-002 Robots Create
-     POST /api/v1/robots/create
-### Description: 
-    เรียกข้อมูล Robots
-### Json data:
-| Field | Description | Optional |
-| ------ | ----------------------------------|---------|
-| robotKey|unique key| NO|
-| robotName|Object multi language| NO|
-| robotDetail|Object multi language| NO|
-| fileimageslot1|สี่เหลี่ยมจตุรัส   dir media/images| |
-| modelStageVersion|ทศนิยม| |
-| fileAccessBundles_iOS |part media/ios| |
-| fileAccessBundles_Android |part media/android| |
-| metaData|speed decimal/maxHp decimal| NO|
-| isActice|bool| NO|
-
-### Returns:
-```json
-{
-    "isSuccess": true,
-    "message": "Success Create Robots",
-    "data": {
-        "robot": {
-        }
-    }
-}
-```
-
 
 ## [x] D-003 Robots Update
      POST /api/v1/robots/update/:id
@@ -93,7 +64,7 @@
 | robotName|Object multi language| NO|
 | robotDetail|Object multi language| NO|
 | fileimageslot1|สี่เหลี่ยมจตุรัส   dir media/images| |
-| modelStageVersion|ทศนิยม| |
+| modelStageVersion|decimal| |
 | fileAccessBundles_iOS |part media/ios| |
 | fileAccessBundles_Android |part media/android| |
 | metaData|speed decimal/maxHp decimal| NO|
@@ -111,7 +82,7 @@
 }
 ```
 
-## [x] D-005 Robots Get
+## [x] D-004 Robots Get
      GET /api/v1/robots/get/:id
 ### Description: 
     เรียกรายละเอียดข้อมูล Robots
@@ -120,6 +91,23 @@
 {
     "isSuccess": true,
     "message": "Return Robots",
+    "data": {
+        "robot": {
+        }
+    }
+}
+```
+
+
+## [x] D-005 Robots Delete
+     GET /api/v1/robots/delete/:id
+### Description: 
+    ลบข้อมูล Robots
+### Returns:
+```json
+{
+    "isSuccess": true,
+    "message": "Success Delete Robots",
     "data": {
         "robot": {
         }
