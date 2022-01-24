@@ -1,7 +1,7 @@
 # D. Robot API.
 
 ## [x] D-001 Robots list
-     GET /api/v1/robot/list
+     GET /api/v1/robots/list
 ### Description: 
     เรียกข้อมูล Robots
 
@@ -9,75 +9,58 @@
 ```json
 {
     "isSuccess": true,
-    "message": "Return Robots",
+    "message": "Return Robot",
     "data": {
-        "count": 0,
-        "robots": [
-        ],
+        "count": 2,
         "limit": 10,
         "page": 1,
-        "perPage": 0
-    }
-}
-```
-
-## [x] D-002 Robots Create
-     POST /api/v1/robots/create
-### Description: 
-    เรียกข้อมูล Robots
-### Json data:
-| Field | Description | Optional |
-| ------ | ----------------------------------|---------|
-| robotKey|unique key| NO|
-| robotName|Object multi language| NO|
-| robotDetail|Object multi language| NO|
-| fileimageslot1|สี่เหลี่ยมจตุรัส   dir media/images| |
-| modelStageVersion|ทศนิยม| |
-| fileAccessBundles_iOS |part media/ios| |
-| fileAccessBundles_Android |part media/android| |
-| metaData|speed decimal/maxHp decimal| NO|
-| isActice|bool| NO|
-
-### Returns:
-```json
-{
-    "isSuccess": true,
-    "message": "Return Robots Create ",
-    "data": {
-        "robot": {
-
-        }
-    }
-}
-```
-
-
-
-## [x] D-003 Robots Update
-     POST /api/v1/robots/update/:id
-### Description: 
-    แก้ไขข้อมูล Robots
-### Json data:
-| Field | Description | Optional |
-| ------ | ----------------------------------|---------|
-| robotKey|unique key| NO|
-| robotName|Object multi language| NO|
-| robotDetail|Object multi language| NO|
-| fileimageslot1|สี่เหลี่ยมจตุรัส   dir media/images| |
-| modelStageVersion|decimal| |
-| fileAccessBundles_iOS |part media/ios| |
-| fileAccessBundles_Android |part media/android| |
-| metaData|speed decimal/maxHp decimal| NO|
-| isActice|bool| NO|
-
-### Returns:
-```json
-{
-    "isSuccess": true,
-    "message": "Return Robots",
-    "data": {
-        "robot": {
-        }
+        "perPage": 0,
+        "robots": [
+            {
+                "_id": "61e0de90b417292419468199",
+                "created_at": "2022-01-18T08:11:23.635Z",
+                "fileAccessBundles_android": "61e637f5a4183cba9aaea17a.jpeg",
+                "fileAccessBundles_ios": "61e6389ea4183cba9aaea17f.jpeg",
+                "fileAccessBundles_windows": "61e637f5a4183cba9aaea17b.jpeg",
+                "fileimageslot1": "61e63351a4183cba9aaea167.jpg",
+                "isActive": true,
+                "metaData": {
+                    "maxHp": 0,
+                    "speed": 0
+                },
+                "metaDataCurrentId": "61ea511d6f346fc292be033e",
+                "modelStageVersion": 1.1,
+                "robotDetail": {
+                    "en": "robot1",
+                    "th": null
+                },
+                "robotKey": "robot1",
+                "robotName": {
+                    "en": "robot1",
+                    "th": null
+                },
+                "updated_at": "2022-01-21T08:02:12.82Z"
+            },
+            {
+                "_id": "61ea54986f346fc292be0374",
+                "created_at": "2022-01-21T06:37:12.822Z",
+                "fileAccessBundles_android": "",
+                "fileAccessBundles_ios": "",
+                "fileAccessBundles_windows": "",
+                "fileimageslot1": "61ea54986f346fc292be0372.jpg",
+                "isActive": true,
+                "modelStageVersion": 1,
+                "robotDetail": {
+                    "en": null,
+                    "th": null
+                },
+                "robotKey": "robot2",
+                "robotName": {
+                    "en": "robot2",
+                    "th": null
+                }
+            }
+        ]
     }
 }
 ```
@@ -90,27 +73,34 @@
 ```json
 {
     "isSuccess": true,
-    "message": "Return Robots",
+    "message": "success Return Robot",
     "data": {
-        "robot": {
+        "robots": {
+            "_id": "61e0de90b417292419468199",
+            "created_at": "2022-01-18T08:11:23.635Z",
+            "fileAccessBundles_android": "61e637f5a4183cba9aaea17a.jpeg",
+            "fileAccessBundles_ios": "61e6389ea4183cba9aaea17f.jpeg",
+            "fileAccessBundles_windows": "61e637f5a4183cba9aaea17b.jpeg",
+            "fileimageslot1": "61e63351a4183cba9aaea167.jpg",
+            "isActive": true,
+            "metaData": {
+                "maxHp": 0,
+                "speed": 0
+            },
+            "metaDataCurrentId": "61ea511d6f346fc292be033e",
+            "modelStageVersion": 1.1,
+            "robotDetail": {
+                "en": "robot1",
+                "th": null
+            },
+            "robotKey": "robot1",
+            "robotName": {
+                "en": "robot1",
+                "th": null
+            },
+            "updated_at": "2022-01-21T08:02:12.82Z"
         }
     }
 }
 ```
 
-
-## [x] D-005 Robots Delete
-     GET /api/v1/robots/delete/:id
-### Description: 
-    ลบข้อมูล Robots
-### Returns:
-```json
-{
-    "isSuccess": true,
-    "message": "Success Delete Robots",
-    "data": {
-        "robot": {
-        }
-    }
-}
-```
