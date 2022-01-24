@@ -24,10 +24,6 @@
                 "fileAccessBundles_windows": "",
                 "fileimageslot1": "61e63351a4183cba9aaea167.jpg",
                 "isActive": true,
-                "metaData": {
-                    "maxHp": 0,
-                    "speed": 0
-                },
                 "metaDataCurrentId": "61ea511d6f346fc292be033e",
                 "modelStageVersion": 1.1,
                 "robotDetail": {
@@ -92,15 +88,11 @@
             "fileAccessBundles_windows": "",
             "fileimageslot1": "61e63351a4183cba9aaea167.jpg",
             "isActive": true,
-            "metaData": {
-                "maxHp": 0,
-                "speed": 0
-            },
             "metaDataCurrentId": "61ea511d6f346fc292be033e",
             "modelStageVersion": 1.1,
             "robotDetail": {
                 "en": "robot1",
-                "th": null
+                "th": ""
             },
             "robotKey": "robot1",
             "robotName": {
