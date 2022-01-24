@@ -28,12 +28,12 @@
                 "modelStageVersion": 1.1,
                 "robotDetail": {
                     "en": "robot1",
-                    "th": null
+                    "th": ""
                 },
                 "robotKey": "robot1",
                 "robotName": {
                     "en": "robot1",
-                    "th": null
+                    "th": ""
                 },
                 "updated_at": "2022-01-21T08:02:12.82Z",
                "metaDataCurrent" :  {
@@ -56,13 +56,13 @@
                 "isActive": true,
                 "modelStageVersion": 1,
                 "robotDetail": {
-                    "en": null,
-                    "th": null
+                    "en": "",
+                    "th": ""
                 },
                 "robotKey": "robot2",
                 "robotName": {
                     "en": "robot2",
-                    "th": null
+                    "th": ""
                 }
             }
         ]
@@ -97,7 +97,7 @@
             "robotKey": "robot1",
             "robotName": {
                 "en": "robot1",
-                "th": null
+                "th": ""
             },
             "updated_at": "2022-01-21T08:02:12.82Z",
             "metaDataCurrent" :  {
