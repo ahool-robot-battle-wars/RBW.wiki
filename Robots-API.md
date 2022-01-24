@@ -19,9 +19,9 @@
             {
                 "_id": "61e0de90b417292419468199",
                 "created_at": "2022-01-18T08:11:23.635Z",
-                "fileAccessBundles_android": "61e637f5a4183cba9aaea17a.jpeg",
-                "fileAccessBundles_ios": "61e6389ea4183cba9aaea17f.jpeg",
-                "fileAccessBundles_windows": "61e637f5a4183cba9aaea17b.jpeg",
+                "fileAccessBundles_android": "",
+                "fileAccessBundles_ios": "",
+                "fileAccessBundles_windows": "",
                 "fileimageslot1": "61e63351a4183cba9aaea167.jpg",
                 "isActive": true,
                 "metaData": {
@@ -39,7 +39,16 @@
                     "en": "robot1",
                     "th": null
                 },
-                "updated_at": "2022-01-21T08:02:12.82Z"
+                "updated_at": "2022-01-21T08:02:12.82Z",
+               "metaDataCurrent" :  {
+                   "_id" : "61ea511d6f346fc292be033e",
+                   "robotId" : "61e0de90b417292419468199",
+                   "speed" : 1.0,
+                   "maxHp" : 1.2,
+                   "created_at" : "2022-01-21T06:22:21.625Z"
+               }
+    
+
             },
             {
                 "_id": "61ea54986f346fc292be0374",
@@ -78,9 +87,9 @@
         "robots": {
             "_id": "61e0de90b417292419468199",
             "created_at": "2022-01-18T08:11:23.635Z",
-            "fileAccessBundles_android": "61e637f5a4183cba9aaea17a.jpeg",
-            "fileAccessBundles_ios": "61e6389ea4183cba9aaea17f.jpeg",
-            "fileAccessBundles_windows": "61e637f5a4183cba9aaea17b.jpeg",
+            "fileAccessBundles_android": "",
+            "fileAccessBundles_ios": "",
+            "fileAccessBundles_windows": "",
             "fileimageslot1": "61e63351a4183cba9aaea167.jpg",
             "isActive": true,
             "metaData": {
@@ -98,7 +107,14 @@
                 "en": "robot1",
                 "th": null
             },
-            "updated_at": "2022-01-21T08:02:12.82Z"
+            "updated_at": "2022-01-21T08:02:12.82Z",
+            "metaDataCurrent" :  {
+                   "_id" : "61ea511d6f346fc292be033e",
+                   "robotId" : "61e0de90b417292419468199",
+                   "speed" : 1.0,
+                   "maxHp" : 1.2,
+                   "created_at" : "2022-01-21T06:22:21.625Z"
+            }
         }
     }
 }
