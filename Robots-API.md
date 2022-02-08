@@ -82,8 +82,8 @@
             "metaDataCurrentId": "61f7a0a9037e25f63e239ccc",
             "modelStageVersion": 0,
             "robotDetail": {
-                "en": null,
-                "th": null
+                "en":"",
+                "th": ""
             },
             "robotKey": "smoker",
             "robotMetaDataName": "Smoker",
