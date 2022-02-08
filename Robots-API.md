@@ -112,3 +112,23 @@
 }
 ```
 
+
+## [x] D-005 Robots Meta Data Update All Version 
+     GET /api/v1/robotsMetaData/update/allVersion
+### Description: 
+    อัพเดทข้อมูล Robots Robots MetaData
+### Form data:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+|Version |Version| |
+|robotId[] |Robots Select Array| |
+|selectAll |Select All Robot| |
+
+### Returns:
+```json
+{
+    "isSuccess": true,
+    "message": "success Update Robot Meta Data All",
+    "data": {}
+}
+```
