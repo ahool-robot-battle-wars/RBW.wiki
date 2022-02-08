@@ -11,61 +11,47 @@
     "isSuccess": true,
     "message": "Return Robot",
     "data": {
-        "count": 2,
-        "limit": 10,
-        "page": 1,
+        "count": 8,
+        "limit": 1,
+        "page": 8,
         "perPage": 0,
         "robots": [
             {
-                "_id": "61e0de90b417292419468199",
-                "created_at": "2022-01-18T08:11:23.635Z",
+                "_id": "61f778539ef741bc19eb9de4",
+                "buleDiamond": 800,
+                "created_at": "2022-01-31T05:49:07.904Z",
+                "description": "สูง 22 เมตร หนัก 5,400 ตัน\r\nหุ่นยนต์จากกลุ่มอุตสาหกรรม ปล่อยควัน PM2.5 บดบังทัศนวิสัยจากศัตรูยาวนานถึง 5 นาที ทนต่อสภาพสิ่งแวดล้อมอันเลวร้าย ขับเคลื่อนด้วยพลัง Waste Energy",
                 "fileAccessBundles_android": "",
                 "fileAccessBundles_ios": "",
                 "fileAccessBundles_windows": "",
-                "fileimageslot1": "61e63351a4183cba9aaea167.jpg",
+                "fileimagesMetaDatalot1": "61f7a0a9037e25f63e239cca.jpg",
+                "fileimageslot1": "61f778539ef741bc19eb9de2.jpg",
+                "grade": "A",
                 "isActive": true,
-                "metaDataCurrentId": "61ea511d6f346fc292be033e",
-                "modelStageVersion": 1.1,
+                "maxHp": 54500,
+                "metaDataCurrentId": "61f7a0a9037e25f63e239ccc",
+                "modelStageVersion": 0,
                 "robotDetail": {
-                    "en": "robot1",
+                    "en":"",
                     "th": ""
                 },
-                "robotKey": "robot1",
+                "robotKey": "smoker",
+                "robotMetaDataName": "Smoker",
+                "robotMetaDataVersion": 1,
                 "robotName": {
-                    "en": "robot1",
+                    "en": "Smoker",
                     "th": ""
                 },
-                "updated_at": "2022-01-21T08:02:12.82Z",
-               "metaDataCurrent" :  {
-                   "_id" : "61ea511d6f346fc292be033e",
-                   "robotId" : "61e0de90b417292419468199",
-                   "speed" : 1.0,
-                   "maxHp" : 1.2,
-                   "created_at" : "2022-01-21T06:22:21.625Z"
-               }
-    
-
+                "shoulderSlot_a": "M",
+                "shoulderSlot_b": "M",
+                "shoulderSlot_c": "M",
+                "shoulderSlot_d": "M",
+                "size": "M",
+                "speed": 100,
+                "updated_at": "2022-02-03T02:20:13.326Z",
+                "vioDiamond": 1400000
             },
-            {
-                "_id": "61ea54986f346fc292be0374",
-                "created_at": "2022-01-21T06:37:12.822Z",
-                "fileAccessBundles_android": "",
-                "fileAccessBundles_ios": "",
-                "fileAccessBundles_windows": "",
-                "fileimageslot1": "61ea54986f346fc292be0372.jpg",
-                "isActive": true,
-                "modelStageVersion": 1,
-                "robotDetail": {
-                    "en": "",
-                    "th": ""
-                },
-                "robotKey": "robot2",
-                "robotName": {
-                    "en": "robot2",
-                    "th": ""
-                }
-            }
-        ]
+         ]
     }
 }
 ```
@@ -81,32 +67,39 @@
     "message": "success Return Robot",
     "data": {
         "robots": {
-            "_id": "61e0de90b417292419468199",
-            "created_at": "2022-01-18T08:11:23.635Z",
+            "_id": "61f778539ef741bc19eb9de4",
+            "buleDiamond": 800,
+            "created_at": "2022-01-31T05:49:07.904Z",
+            "description": "สูง 22 เมตร หนัก 5,400 ตัน\r\nหุ่นยนต์จากกลุ่มอุตสาหกรรม ปล่อยควัน PM2.5 บดบังทัศนวิสัยจากศัตรูยาวนานถึง 5 นาที ทนต่อสภาพสิ่งแวดล้อมอันเลวร้าย ขับเคลื่อนด้วยพลัง Waste Energy",
             "fileAccessBundles_android": "",
             "fileAccessBundles_ios": "",
             "fileAccessBundles_windows": "",
-            "fileimageslot1": "61e63351a4183cba9aaea167.jpg",
+            "fileimagesMetaDatalot1": "61f7a0a9037e25f63e239cca.jpg",
+            "fileimageslot1": "61f778539ef741bc19eb9de2.jpg",
+            "grade": "A",
             "isActive": true,
-            "metaDataCurrentId": "61ea511d6f346fc292be033e",
-            "modelStageVersion": 1.1,
+            "maxHp": 54500,
+            "metaDataCurrentId": "61f7a0a9037e25f63e239ccc",
+            "modelStageVersion": 0,
             "robotDetail": {
-                "en": "robot1",
-                "th": ""
+                "en": null,
+                "th": null
             },
-            "robotKey": "robot1",
+            "robotKey": "smoker",
+            "robotMetaDataName": "Smoker",
+            "robotMetaDataVersion": 1,
             "robotName": {
-                "en": "robot1",
+                "en": "Smoker",
                 "th": ""
             },
-            "updated_at": "2022-01-21T08:02:12.82Z",
-            "metaDataCurrent" :  {
-                   "_id" : "61ea511d6f346fc292be033e",
-                   "robotId" : "61e0de90b417292419468199",
-                   "speed" : 1.0,
-                   "maxHp" : 1.2,
-                   "created_at" : "2022-01-21T06:22:21.625Z"
-            }
+            "shoulderSlot_a": "M",
+            "shoulderSlot_b": "M",
+            "shoulderSlot_c": "M",
+            "shoulderSlot_d": "M",
+            "size": "M",
+            "speed": 100,
+            "updated_at": "2022-02-03T02:20:13.326Z",
+            "vioDiamond": 1400000
         }
     }
 }
