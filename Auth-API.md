@@ -781,11 +781,17 @@
 ``` json
 {
     "isSuccess": true,
-    "message": "success Login with Guest",
+    "message": "success Register with Guest",
     "data": {
-        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdXRob3JpemVkIjp0cnVlLCJsYXN0VHlwZUxvZ2luIjoiZ3Vlc3QiLCJ1c2VySWQiOiI2MWMxODUxMWZhMmMxMGM1NzlhOTU0MjcifQ.efUx4iuw9vGQwoXQJUYXEqyHUNDvl7XK_PhYPJkq3K4",
+        "player": {
+            "_id": "620364f3685a0118bbaa9828",
+            "created_at": "2022-02-09T06:53:39.939Z",
+            "name": "",
+            "userId": "620364f3685a0118bbaa9827"
+        },
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdXRob3JpemVkIjp0cnVlLCJsYXN0VHlwZUxvZ2luIjoiZ3Vlc3QiLCJ1c2VySWQiOiI2MjAzNjRmMzY4NWEwMTE4YmJhYTk4MjcifQ.6-7fuS-nj6AWxkJ05Ewne0iVPYJgOie-ujx4hGfC2mE",
         "user": {
-            "_id": "61c18511fa2c10c579a95427",
+            "_id": "620364f3685a0118bbaa9827",
             "isVerified": false,
             "pin": "",
             "tel": "",
@@ -799,9 +805,11 @@
             "googleEmail": "",
             "dateOfBirth": "",
             "lastTypeLogin": "guest",
-            "deviceUdid": "xxxxxxx",
-            "deviceName": "xxxxxxx",
-            "lastLogin": "2021-12-21T08:18:10.866Z",
+            "deviceUdid": "xxxxxxxx",
+            "deviceName": "xxxxxxxx",
+            "userRole": "user",
+            "os": "android",
+            "lastLogin": "2022-02-09T06:53:39.937Z",
             "verifyDate": "0001-01-01T00:00:00Z"
         }
     }
