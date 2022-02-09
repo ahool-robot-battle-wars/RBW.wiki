@@ -56,7 +56,7 @@
 }
 ```
 
-## [x] D-004 Robots Get
+## [x] D-002 Robots Get
      GET /api/v1/robots/get/:id
 ### Description: 
     เรียกรายละเอียดข้อมูล Robots
@@ -106,7 +106,7 @@
 ```
 
 
-## [x] D-005 Robots Meta Data Update All Version 
+## [x] D-003 Robots Meta Data Update All Version 
      GET /api/v1/robotsMetaData/update/allVersion
 ### Description: 
     อัพเดทข้อมูล Robots Robots MetaData
