@@ -3,7 +3,13 @@
 ## [x] E-001 Robots Meta Data list
      GET /api/v1/robotsMetaData/list
 ### Description: 
-    เรียกข้อมูล Robots
+    เรียกข้อมูล Robots Meta Data
+### Parameter data:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| limit|limit default  10| |
+| page|page default 0| |
+| robotId|RobotId| |
 
 ### Returns:
 ```json
