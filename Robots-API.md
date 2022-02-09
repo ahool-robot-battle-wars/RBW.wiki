@@ -4,6 +4,11 @@
      GET /api/v1/robots/list
 ### Description: 
     เรียกข้อมูล Robots
+### Parameter data:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| limit|limit default  10| |
+| page|page default 0| |
 
 ### Returns:
 ```json
