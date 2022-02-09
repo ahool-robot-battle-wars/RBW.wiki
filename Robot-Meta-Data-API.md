@@ -1,6 +1,6 @@
 # E. Robot Meta Data API.
 
-## [x] E-001 Robots list
+## [x] E-001 Robots Meta Data list
      GET /api/v1/robotsMetaData/list
 ### Description: 
     เรียกข้อมูล Robots
