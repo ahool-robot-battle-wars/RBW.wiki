@@ -962,40 +962,7 @@
 | deviceName |deviceName |NO|
 ### Return:
 ``` json
-{
-    "isSuccess": true,
-    "message": "Return User Profile",
-    "data": {
-        "player": {
-            "_id": "62020d83ece88cf36cce2dfb",
-            "created_at": "2022-02-08T06:28:19.293Z",
-            "name": "อัศนันท์ วิเชียร",
-            "userId": "62020d83ece88cf36cce2dfa"
-        },
-        "user": {
-            "_id": "62020d83ece88cf36cce2dfa",
-            "isVerified": true,
-            "pin": "185060",
-            "tel": "",
-            "email": "sanan48@gmail.com",
-            "password": "",
-            "name": "อัศนันท์ วิเชียร",
-            "username": "",
-            "facebookId": "",
-            "facebookEmail": "",
-            "googleId": "103012409061888563170",
-            "googleEmail": "sanan48@gmail.com",
-            "dateOfBirth": "",
-            "lastTypeLogin": "google",
-            "deviceUdid": "",
-            "deviceName": "",
-            "userRole": "user",
-            "os": "",
-            "lastLogin": "2022-02-09T02:08:30.871Z",
-            "verifyDate": "2022-02-08T06:28:19.292Z"
-        }
-    }
-}```
+```
 ### Returns Fali:
 ```json
 {
