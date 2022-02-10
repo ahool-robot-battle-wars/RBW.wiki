@@ -962,6 +962,40 @@
 | deviceName |deviceName |NO|
 ### Return:
 ``` json
+{
+    "isSuccess": true,
+    "message": "Success Unlink User Guest",
+    "data": {
+        "player": {
+            "_id": "6204a8539a5dd75dc2441f1f",
+            "created_at": "2022-02-10T05:53:23.922Z",
+            "name": "",
+            "userId": "6204a8539a5dd75dc2441f1e"
+        },
+        "user": {
+            "_id": "6204a8539a5dd75dc2441f1e",
+            "isVerified": false,
+            "pin": "",
+            "tel": "",
+            "email": "",
+            "password": "",
+            "name": "",
+            "username": "",
+            "facebookId": "100002123750012",
+            "facebookEmail": "",
+            "googleId": "",
+            "googleEmail": "",
+            "dateOfBirth": "",
+            "lastTypeLogin": "guest",
+            "deviceUdid": "",
+            "deviceName": "",
+            "userRole": "user",
+            "os": "",
+            "lastLogin": "2022-02-10T05:53:23.92Z",
+            "verifyDate": "0001-01-01T00:00:00Z"
+        }
+    }
+}
 ```
 ### Returns Fali:
 ```json
