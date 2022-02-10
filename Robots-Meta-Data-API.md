@@ -1,4 +1,4 @@
-# E. Robot Meta Data API.
+# E. Robots Meta Data API.
 
 ## [x] E-001 Robots Meta Data list
      GET /api/v1/robotsMetaData/list
