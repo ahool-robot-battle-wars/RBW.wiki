@@ -1176,7 +1176,7 @@
 }
 ```
 
-## [x] 0.23 Linkemail
+## [x] 0.23 Link Email
     POST /api/v1/auth/manual/linkEmail
 ### Headers:
 | Field | Description | Optional |
@@ -1189,11 +1189,38 @@
 ### Return:
 ``` json
 {
-    "data": {
-
-     },
     "isSuccess": true,
-    "message":"Success Link User Email"
+    "message": "Success Link User Email",
+    "data": {
+        "player": {
+            "_id": "6204b5e557a1d8c4a37ded4e",
+            "created_at": "2022-02-10T06:51:17.634Z",
+            "name": "",
+            "userId": "6204b5e557a1d8c4a37ded4d"
+        },
+        "user": {
+            "_id": "6204b5e557a1d8c4a37ded4d",
+            "isVerified": false,
+            "pin": "",
+            "tel": "",
+            "email": "atsanan@gmail.com",
+            "password": "",
+            "name": "",
+            "username": "",
+            "facebookId": "",
+            "facebookEmail": "",
+            "googleId": "",
+            "googleEmail": "",
+            "dateOfBirth": "",
+            "lastTypeLogin": "guest",
+            "deviceUdid": "12345678",
+            "deviceName": "12345678",
+            "userRole": "user",
+            "os": "Android",
+            "lastLogin": "2022-02-10T06:51:17.633Z",
+            "verifyDate": "0001-01-01T00:00:00Z"
+        }
+    }
 }
 ```
 ## [x] 0.23 Uninkemail
@@ -1209,10 +1236,37 @@
 ### Return:
 ``` json
 {
-    "data": {
-
-     },
     "isSuccess": true,
-    "message":"Success Unlink User Email"
+    "message": "Success Unlink User Email",
+    "data": {
+        "player": {
+            "_id": "6204b5e557a1d8c4a37ded4e",
+            "created_at": "2022-02-10T06:51:17.634Z",
+            "name": "",
+            "userId": "6204b5e557a1d8c4a37ded4d"
+        },
+        "user": {
+            "_id": "6204b5e557a1d8c4a37ded4d",
+            "isVerified": false,
+            "pin": "",
+            "tel": "",
+            "email": "",
+            "password": "",
+            "name": "",
+            "username": "",
+            "facebookId": "",
+            "facebookEmail": "",
+            "googleId": "",
+            "googleEmail": "",
+            "dateOfBirth": "",
+            "lastTypeLogin": "guest",
+            "deviceUdid": "12345678",
+            "deviceName": "12345678",
+            "userRole": "user",
+            "os": "Android",
+            "lastLogin": "2022-02-10T06:51:17.633Z",
+            "verifyDate": "0001-01-01T00:00:00Z"
+        }
+    }
 }
 ```
