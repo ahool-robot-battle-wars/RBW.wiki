@@ -393,11 +393,38 @@
 ### Returns:
 ```json
 {
-    "data":{
-        
-     },
-    "isSuccess": false,
-    "message":"Please Recive Your Email For Reset Password"
+    "isSuccess": true,
+    "message": "success send mail forgot password",
+    "data": {
+        "player": {
+            "_id": "62033c44b842c019e3185f1d",
+            "created_at": "2022-02-09T04:00:04.046Z",
+            "name": "อัศนันท์ วิเชียร",
+            "userId": "62033c44b842c019e3185f1c"
+        },
+        "user": {
+            "_id": "62033c44b842c019e3185f1c",
+            "isVerified": true,
+            "pin": "232387",
+            "tel": "",
+            "email": "atsananwichain@hotmail.com",
+            "password": "$2a$04$VoCsLhBWGkTj0WAek4nZE./f0u2F4wjhwpwip6nMZB66kb1k0FkGu",
+            "name": "อัศนันท์ วิเชียร",
+            "username": "atsanan1",
+            "facebookId": "",
+            "facebookEmail": "",
+            "googleId": "",
+            "googleEmail": "",
+            "dateOfBirth": "",
+            "lastTypeLogin": "manual",
+            "deviceUdid": "",
+            "deviceName": "",
+            "userRole": "user",
+            "os": "",
+            "lastLogin": "2022-02-10T03:39:11.323Z",
+            "verifyDate": "2022-02-09T04:01:08.412Z"
+        }
+    }
 }
 ```
 
