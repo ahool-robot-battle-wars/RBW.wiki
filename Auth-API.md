@@ -205,22 +205,38 @@
 ### Returns:
 ```json
 {
-    "data":{
-            "user":{
-                "_id":"619b824bcdc4c75037362955",
-                "name" : "อัศนันท์ วิเชียร",
-                "tel" : "0866847336",
-                "dateOfBirth" : "05/16/1993",
-                "email":"atsananwichain@hotmail.com",
-                "username":"atsanan",
-                "googleId" : "103012409061888563170",
-                "googleEmail" : "sanan48@gmail.com",
-                "facebookId" : "592696988706548",
-                "facebookEmail" : "atsananwichain2019@gmail.com",
-           }
-     },
     "isSuccess": true,
-    "message":"success Link with Manual"
+    "message": "Success Link User Manual",
+    "data": {
+        "player": {
+            "_id": "62020d83ece88cf36cce2dfb",
+            "created_at": "2022-02-08T06:28:19.293Z",
+            "name": "อัศนันท์ วิเชียร",
+            "userId": "62020d83ece88cf36cce2dfa"
+        },
+        "user": {
+            "_id": "62020d83ece88cf36cce2dfa",
+            "isVerified": true,
+            "pin": "185060",
+            "tel": "",
+            "email": "sanan48@gmail.com",
+            "password": "$2a$04$OUFEfw6rnBFrmnTzqKsYXuX.1551JkWaiMXjieQgc.MvC8DO/DG5e",
+            "name": "อัศนันท์ วิเชียร",
+            "username": "atsanan",
+            "facebookId": "",
+            "facebookEmail": "",
+            "googleId": "103012409061888563170",
+            "googleEmail": "sanan48@gmail.com",
+            "dateOfBirth": "",
+            "lastTypeLogin": "google",
+            "deviceUdid": "",
+            "deviceName": "",
+            "userRole": "user",
+            "os": "",
+            "lastLogin": "2022-02-10T03:29:35.371Z",
+            "verifyDate": "2022-02-08T06:28:19.292Z"
+        }
+    }
 }
 ```
 
@@ -253,22 +269,38 @@
 ### Returns:
 ```json
 {
-    "data":{
-            "user":{
-                "_id":"619b824bcdc4c75037362955",
-                "name" : "อัศนันท์ วิเชียร",
-                "tel" : "0866847336",
-                "dateOfBirth" : "05/16/1993",
-                "email":"atsananwichain@hotmail.com",
-                "username":"atsanan",
-                "googleId" : "103012409061888563170",
-                "googleEmail" : "sanan48@gmail.com",
-                "facebookId" : "592696988706548",
-                "facebookEmail" : "atsananwichain2019@gmail.com",
-           }
-     },
     "isSuccess": true,
-    "message":"success Link with Manual"
+    "message": "Success Unlink User Manual",
+    "data": {
+        "player": {
+            "_id": "62020d83ece88cf36cce2dfb",
+            "created_at": "2022-02-08T06:28:19.293Z",
+            "name": "อัศนันท์ วิเชียร",
+            "userId": "62020d83ece88cf36cce2dfa"
+        },
+        "user": {
+            "_id": "62020d83ece88cf36cce2dfa",
+            "isVerified": true,
+            "pin": "185060",
+            "tel": "",
+            "email": "sanan48@gmail.com",
+            "password": "",
+            "name": "อัศนันท์ วิเชียร",
+            "username": "",
+            "facebookId": "",
+            "facebookEmail": "",
+            "googleId": "103012409061888563170",
+            "googleEmail": "sanan48@gmail.com",
+            "dateOfBirth": "",
+            "lastTypeLogin": "google",
+            "deviceUdid": "",
+            "deviceName": "",
+            "userRole": "user",
+            "os": "",
+            "lastLogin": "2022-02-10T03:29:35.371Z",
+            "verifyDate": "2022-02-08T06:28:19.292Z"
+        }
+    }
 }
 ```
 
