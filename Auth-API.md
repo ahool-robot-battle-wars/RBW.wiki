@@ -141,7 +141,7 @@
 ```json
 {
     "isSuccess": true,
-    "message": "success Login with Manual",
+    "message": "success Confirm Email",
     "data": {
         "player": {
             "_id": "62033c44b842c019e3185f1d",
@@ -317,8 +317,8 @@
 ```
 
 
-## [x] A-006 User Change Password
-    POST /api/v1/auth/manual/changePassword
+## [x] A-006 User Update Password
+    POST /api/v1/auth/manual/updatePassword
 ### Description: 
     เปลี่ยน password กรณีอยู่ในระบบแล้ว และมีข้อมูลบัญชี Manual
 ### Headers:
@@ -333,22 +333,38 @@
 ### Returns:
 ```json
 {
-    "data":{
-            "user":{
-                "_id":"619b824bcdc4c75037362955",
-                "name" : "อัศนันท์ วิเชียร",
-                "tel" : "0866847336",
-                "dateOfBirth" : "05/16/1993",
-                "email":"atsananwichain@hotmail.com",
-                "username":"atsanan",
-                "googleId" : "103012409061888563170",
-                "googleEmail" : "sanan48@gmail.com",
-                "facebookId" : "592696988706548",
-                "facebookEmail" : "atsananwichain2019@gmail.com",
-           }
-     },
     "isSuccess": true,
-    "message":"success Link with Manual"
+    "message": "Success Update Password",
+    "data": {
+        "player": {
+            "_id": "62033c44b842c019e3185f1d",
+            "created_at": "2022-02-09T04:00:04.046Z",
+            "name": "อัศนันท์ วิเชียร",
+            "userId": "62033c44b842c019e3185f1c"
+        },
+        "user": {
+            "_id": "62033c44b842c019e3185f1c",
+            "isVerified": true,
+            "pin": "232387",
+            "tel": "",
+            "email": "atsananwichain@hotmail.com",
+            "password": "$2a$04$9OHCkw8ZlWpxGbJof1ASVeYm5VCey3TBE5LrfV1DePW7PrrQBfn.C",
+            "name": "อัศนันท์ วิเชียร",
+            "username": "atsanan1",
+            "facebookId": "",
+            "facebookEmail": "",
+            "googleId": "",
+            "googleEmail": "",
+            "dateOfBirth": "",
+            "lastTypeLogin": "manual",
+            "deviceUdid": "",
+            "deviceName": "",
+            "userRole": "user",
+            "os": "",
+            "lastLogin": "2022-02-10T03:39:11.323Z",
+            "verifyDate": "2022-02-09T04:01:08.412Z"
+        }
+    }
 }
 ```
 
