@@ -1,7 +1,7 @@
-# E.  Meta Datas API.
+# E.  Meta Data API.
 
-## [x] E-001 Meta Datas list
-     GET /api/v1/metaDatas/list
+## [x] E-001 Meta Data list
+     GET /api/v1/metaData/list
 ### Description: 
     เรียกข้อมูล  Meta Data
 ### Parameter data:
@@ -21,7 +21,7 @@
         "limit": 10,
         "page": 1,
         "perPage": 0,
-        "metaDatas": [
+        "metaData": [
             {
                 "_id": "61f7a0a9037e25f63e239ccc",
                 "buleDiamond": 800,
@@ -61,7 +61,7 @@
     "isSuccess": true,
     "message": "success Return Robot Meta Data",
     "data": {
-        "metaDatas": {
+        "metaData": {
             "_id": "61f7a0a9037e25f63e239ccc",
             "buleDiamond": 800,
             "created_at": "2022-01-31T08:41:13.706Z",
