@@ -1,7 +1,7 @@
 # D. Robot API.
 
-## [x] D-001 Robots list
-     GET /api/v1/robots/list
+## [x] D-001 Robot list
+     GET /api/v1/robot/list
 ### Description: 
     เรียกข้อมูล Robots
 ### Parameter data:
@@ -61,8 +61,8 @@
 }
 ```
 
-## [x] D-002 Robots Get
-     GET /api/v1/robots/get/:id
+## [x] D-002 Robot Get
+     GET /api/v1/robot/get/:id
 ### Description: 
     เรียกรายละเอียดข้อมูล Robots
 ### Returns:
