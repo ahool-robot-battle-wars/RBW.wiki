@@ -21,7 +21,7 @@
         "limit": 10,
         "page": 1,
         "perPage": 0,
-        "metaData": [
+        "robots": [
             {
                 "_id": "61f7a0a9037e25f63e239ccc",
                 "buleDiamond": 800,
@@ -61,7 +61,7 @@
     "isSuccess": true,
     "message": "success Return Robot Meta Data",
     "data": {
-        "metaData": {
+        "robots": {
             "_id": "61f7a0a9037e25f63e239ccc",
             "buleDiamond": 800,
             "created_at": "2022-01-31T08:41:13.706Z",
