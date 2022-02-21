@@ -1,6 +1,6 @@
 # F. Asset API.
 
-## [x] F-001 asset list
+## [x] F-001 Asset list
      GET /api/v1/asset/list
 ### Description: 
     เรียกข้อมูล Asset
