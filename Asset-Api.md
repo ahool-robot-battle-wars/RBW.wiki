@@ -39,7 +39,7 @@
     }
 ```
 
-## [x] F-002 AssetGet
+## [x] F-002 Asset Get
      GET /api/v1/asset/get/:id
 ### Description: 
     เรียกรายละเอียดข้อมูล Asset
