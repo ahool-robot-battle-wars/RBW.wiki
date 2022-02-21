@@ -1,6 +1,6 @@
-# E. Asset API.
+# F. Asset API.
 
-## [x] E-001 asset list
+## [x] F-001 asset list
      GET /api/v1/asset/list
 ### Description: 
     เรียกข้อมูล Asset
@@ -39,8 +39,8 @@
     }
 ```
 
-## [x] D-002 Robot Get
-     GET /api/v1/robot/get/:id
+## [x] F-002 AssetGet
+     GET /api/v1/asset/get/:id
 ### Description: 
     เรียกรายละเอียดข้อมูล Asset
 ### Returns:
