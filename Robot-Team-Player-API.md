@@ -1,6 +1,6 @@
-# H.Robot Team Player API.
+# I.Robot Team Player API.
 
-## [x] H-001 Robot Team Player list
+## [x] I-001 Robot Team Player list
      GET /api/v1/robotTeamPlayer/list
 ### Description: 
     เรียกข้อมูล  Robot Team Player
@@ -201,7 +201,7 @@
 }
 ```
 
-## [x] H-002 Add Slot Robot Team Player 
+## [x] I-002 Add Slot Robot Team Player 
      POST /api/v1/robotTeamPlayer/addSlotRobotTeamPlayer
 ### Description: 
     เพิ่มข้อมูล Robot Player Slot
@@ -384,7 +384,7 @@
 }
 ```
 
-## [x] H-003 Swap Slot Robot Team Player 
+## [x] I-003 Swap Slot Robot Team Player 
      POST /api/v1/robotTeamPlayer/swapSlotRobotTeamPlayer
 ### Description: 
     เพิ่มข้อมูล Robot Player Slot
