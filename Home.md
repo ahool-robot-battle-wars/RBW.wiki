@@ -8,3 +8,4 @@ Welcome to the Robot Battle Wars wiki!
 * [x] [2. Mockup](https://github.com/ahool-robot-battle-wars/RBW/wiki/Mock-up-API)
 * [x] [3. Robot](https://github.com/ahool-robot-battle-wars/RBW/wiki/Robot-API)
 * [x] [4. MetaData](https://github.com/ahool-robot-battle-wars/RBW/wiki/Meta-Datas-API)
+* [x] [5. Robot Team Player](https://github.com/ahool-robot-battle-wars/RBW/wiki/Robot-Team-Player-API)
